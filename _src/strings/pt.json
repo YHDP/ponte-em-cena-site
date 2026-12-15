@@ -11,7 +11,7 @@
     "footerNav": "Links do rodapé",
     "updated": "Última atualização:",
     "ogImageAlt": "Ponte em Cena, Conexões Culturais 2026: ponte de treliça verde (Brasil), dourado (encontro) e laranja (Países Baixos)",
-    "glossaryName": "Vocabulário do método — Ponte em Cena",
+    "glossaryName": "Vocabulário do método: Ponte em Cena",
     "credit": "Site por Regen Studio",
     "creditLabel": "Realização"
   },
@@ -47,25 +47,25 @@
       "ogDescription": "Uma metodologia de intercâmbio cultural entre o Brasil e os Países Baixos: Teatro do Oprimido encontrando o design holandês."
     },
     "metodologia": {
-      "title": "Metodologia — Teatro do Oprimido e design holandês | Ponte em Cena",
+      "title": "Metodologia: Teatro do Oprimido e design holandês | Ponte em Cena",
       "ogTitle": "O método: teatro brasileiro como motor de um design holandês",
-      "description": "Os fundamentos do método: o Teatro do Oprimido de Augusto Boal (Teatro-Jornal, Teatro-Imagem, Teatro Legislativo) e a camada holandesa de reflexão — Context Mapping, Kleurendenken e Frame Creation.",
+      "description": "Os fundamentos do método: o Teatro do Oprimido de Augusto Boal (Teatro-Jornal, Teatro-Imagem, Teatro Legislativo) e a camada holandesa de reflexão: Mapeamento de Contexto, Pensamento em Cores e Criação de Quadros.",
       "ogDescription": "Boal encontra Delft: como o teatro vira sessão generativa e o design holandês vira lente de análise."
     },
     "oficinas": {
-      "title": "As três oficinas — diagnosticar, gerar, decidir | Ponte em Cena",
+      "title": "As três oficinas: diagnosticar, gerar, decidir | Ponte em Cena",
       "ogTitle": "Três oficinas, três movimentos",
       "description": "Diagnosticar, gerar, decidir. Três oficinas que cruzam o Teatro do Oprimido de Augusto Boal com métodos holandeses de design. O tema de cada ciclo é definido junto com o Consulado.",
       "ogDescription": "Diagnosticar, gerar, decidir. O movimento define a oficina; o assunto é escolhido com o Consulado."
     },
     "teatro-do-oprimido": {
-      "title": "Teatro do Oprimido — fundamentos da metodologia de Augusto Boal | Ponte em Cena",
+      "title": "Teatro do Oprimido: fundamentos da metodologia de Augusto Boal | Ponte em Cena",
       "ogTitle": "Teatro do Oprimido: a metodologia de Augusto Boal",
       "description": "Documento institucional sobre o Teatro do Oprimido: por que Boal o criou, o espect-ator, o papel do Curinga, as técnicas (Teatro-Jornal, Teatro-Imagem, Teatro Legislativo) e sua aplicação no Ponte em Cena.",
       "ogDescription": "Por que Boal criou o método, o que é um espect-ator, e o que o Curinga faz."
     },
     "sobre": {
-      "title": "Sobre o projeto — Conexões Culturais 2026 | Ponte em Cena",
+      "title": "Sobre o projeto: Conexões Culturais 2026 | Ponte em Cena",
       "ogTitle": "Sobre o Ponte em Cena",
       "description": "Quem realiza o Ponte em Cena, como o projeto nasceu e o que os 200 anos de amizade entre o Brasil e os Países Baixos têm a ver com uma sala de teatro em São Paulo.",
       "ogDescription": "Regen Studio e (in)PULSO, com apoio do Consulado-Geral do Reino dos Países Baixos em São Paulo."
@@ -73,7 +73,7 @@
     "contato": {
       "title": "Contato | Ponte em Cena",
       "ogTitle": "Fale com o Ponte em Cena",
-      "description": "Como entrar em contato com o Ponte em Cena — para participar de uma oficina, propor uma parceria ou saber mais sobre o método.",
+      "description": "Como entrar em contato com o Ponte em Cena, para participar de uma oficina, propor uma parceria ou saber mais sobre o método.",
       "ogDescription": "Para participar, propor uma parceria ou saber mais sobre o método."
     },
     "404": {
@@ -83,20 +83,20 @@
       "description": "Esta página não existe ou mudou de endereço."
     },
     "privacidade": {
-      "title": "Privacidade — o que coletamos e o que não coletamos | Ponte em Cena",
+      "title": "Privacidade: o que coletamos e o que não coletamos | Ponte em Cena",
       "ogTitle": "Privacidade no Ponte em Cena",
       "description": "O que o site coleta, o que não coleta, e como tratamos o material produzido nas oficinas. Sem cookies, sem rastreador de terceiros. LGPD e GDPR.",
       "ogDescription": "Sem cookies, sem rastreador de terceiros. O que coletamos, e o que fazemos com o material das oficinas."
     },
     "diagnosticar": {
-      "title": "Oficina 01 · Diagnosticar — Teatro-Jornal e a leitura cruzada",
+      "title": "Oficina 01 · Diagnosticar: Teatro-Jornal e a leitura cruzada",
       "ogTitle": "Diagnosticar: ler a mesma história pelos dois lados",
-      "description": "A primeira oficina do Ponte em Cena. Uma notícia holandesa e uma brasileira sobre o mesmo assunto, lidas em paralelo com Teatro-Jornal, Context Mapping e Kleurendenken."
+      "description": "A primeira oficina do Ponte em Cena. Uma notícia holandesa e uma brasileira sobre o mesmo assunto, lidas em paralelo com Teatro-Jornal, Mapeamento de Contexto e Pensamento em Cores."
     },
     "gerar": {
-      "title": "Oficina 02 · Gerar — Teatro Fórum e o reenquadramento",
+      "title": "Oficina 02 · Gerar: Teatro Fórum e o reenquadramento",
       "ogTitle": "Gerar: encenar o impasse e reenquadrá-lo",
-      "description": "A segunda oficina do Ponte em Cena. Um impasse encenado, uma plateia que intervém, e o passo do Frame Creation que pergunta a que alavanca ninguém apelou."
+      "description": "A segunda oficina do Ponte em Cena. Um impasse encenado, uma plateia que intervém, e o passo da Criação de Quadros que pergunta a que alavanca ninguém apelou."
     }
   },
   "glossary": {
@@ -122,7 +122,7 @@
     },
     "sessao-generativa": {
       "name": "Sessão generativa",
-      "description": "No Context Mapping, o exercício que alcança o que entrevistas não alcançam. No Ponte em Cena, o teatro é essa sessão."
+      "description": "No Mapeamento de Contexto, o exercício que alcança o que entrevistas não alcançam. No Ponte em Cena, o teatro é essa sessão."
     },
     "camada-tacita": {
       "name": "Camada tácita e latente",
@@ -134,11 +134,11 @@
     },
     "cor-ausente": {
       "name": "A cor ausente",
-      "description": "No Kleurendenken, a via de mudança que ninguém acionou. Costuma ser mais diagnóstica do que a cor dominante."
+      "description": "No Pensamento em Cores, a via de mudança que ninguém acionou. Costuma ser mais diagnóstica do que a cor dominante."
     },
     "paradoxo": {
       "name": "Paradoxo",
-      "description": "No Frame Creation, a formulação que trava o problema: precisamos de X, mas X impede Y. Passo 2 dos nove."
+      "description": "Na Criação de Quadros, a formulação que trava o problema: precisamos de X, mas X impede Y. Passo 2 dos nove."
     },
     "campo": {
       "name": "Campo",

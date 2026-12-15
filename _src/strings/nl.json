@@ -1,5 +1,5 @@
 {
-  "_comment": "Nederlands staat onder /nl/. Slugs blijven identiek aan PT — assets/js/i18n.js leidt de switcher-URL af door de prefix te strippen en opnieuw toe te voegen, dus een pagina staat in elke taal op hetzelfde pad. Register: je-vorm, consequent. Geen em-dash (huisstijl): komma, dubbele punt of haakjes.",
+  "_comment": "Nederlands staat onder /nl/. Slugs blijven identiek aan PT, assets/js/i18n.js leidt de switcher-URL af door de prefix te strippen en opnieuw toe te voegen, dus een pagina staat in elke taal op hetzelfde pad. Register: je-vorm, consequent. Geen em-dash (huisstijl): komma, dubbele punt of haakjes.",
   "ui": {
     "skip": "Naar de inhoud",
     "navLabel": "Hoofdnavigatie",
@@ -11,7 +11,7 @@
     "footerNav": "Links in de voettekst",
     "updated": "Laatst bijgewerkt:",
     "ogImageAlt": "Ponte em Cena, Cultural Connections 2026: een vakwerkbrug die van groen (Brazilië) via goud (de ontmoeting) naar oranje (Nederland) loopt",
-    "glossaryName": "Vocabulaire van de methode — Ponte em Cena",
+    "glossaryName": "Vocabulaire van de methode: Ponte em Cena",
     "credit": "Site door Regen Studio",
     "creditLabel": "Gemaakt door"
   },
@@ -47,19 +47,19 @@
       "ogDescription": "Een methodiek voor culturele uitwisseling tussen Brazilië en Nederland. Theater van de Onderdrukten ontmoet Nederlands ontwerp."
     },
     "metodologia": {
-      "title": "Methodiek — Theater van de Onderdrukten en Nederlands ontwerp | Ponte em Cena",
+      "title": "Methodiek: Theater van de Onderdrukten en Nederlands ontwerp | Ponte em Cena",
       "ogTitle": "De methode: Braziliaans theater als motor van een Nederlands ontwerpproces",
       "description": "De fundamenten van de methode: het Theater van de Onderdrukten van Augusto Boal (Krantentheater, Beeldtheater, Wetgevend Theater) en de Nederlandse reflectielaag met Context Mapping, kleurendenken en Frame Creation.",
       "ogDescription": "Boal ontmoet Delft: hoe theater de generatieve sessie wordt en Nederlands ontwerp de analyselens."
     },
     "oficinas": {
-      "title": "De drie workshops — diagnosticeren, genereren, beslissen | Ponte em Cena",
+      "title": "De drie workshops: diagnosticeren, genereren, beslissen | Ponte em Cena",
       "ogTitle": "Drie workshops, drie bewegingen",
       "description": "Diagnosticeren, genereren, beslissen. Drie workshops die het Theater van de Onderdrukten kruisen met Nederlandse ontwerpmethoden. Het onderwerp van elke cyclus wordt samen met het Consulaat gekozen.",
       "ogDescription": "Diagnosticeren, genereren, beslissen. De beweging bepaalt de workshop, het onderwerp kiezen we met het Consulaat."
     },
     "sobre": {
-      "title": "Over het project — Cultural Connections 2026 | Ponte em Cena",
+      "title": "Over het project: Cultural Connections 2026 | Ponte em Cena",
       "ogTitle": "Over Ponte em Cena",
       "description": "Wie Ponte em Cena maakt, hoe het project is ontstaan, en wat tweehonderd jaar Braziliaans-Nederlandse vriendschap te maken heeft met een repetitieruimte in São Paulo.",
       "ogDescription": "Regen Studio en (in)PULSO, met steun van het Consulaat-Generaal van het Koninkrijk der Nederlanden in São Paulo."
@@ -77,18 +77,18 @@
       "description": "Deze pagina bestaat niet, of is verhuisd."
     },
     "privacidade": {
-      "title": "Privacy — wat we verzamelen en wat niet | Ponte em Cena",
+      "title": "Privacy: wat we verzamelen en wat niet | Ponte em Cena",
       "ogTitle": "Privacy bij Ponte em Cena",
       "description": "Wat deze site verzamelt, wat niet, en hoe we omgaan met het materiaal dat in de workshops ontstaat. Geen cookies, geen tracker van derden. LGPD en AVG.",
       "ogDescription": "Geen cookies, geen tracker van derden. Wat we verzamelen, en wat er met workshopmateriaal gebeurt."
     },
     "diagnosticar": {
-      "title": "Workshop 01 · Diagnosticeren — Krantentheater en de gekruiste lezing",
+      "title": "Workshop 01 · Diagnosticeren: Krantentheater en de gekruiste lezing",
       "ogTitle": "Diagnosticeren: hetzelfde verhaal van twee kanten lezen",
       "description": "De eerste workshop van Ponte em Cena. Twee nieuwsberichten over hetzelfde onderwerp, één uit elk land, naast elkaar gelezen met Krantentheater, Context Mapping en kleurendenken."
     },
     "gerar": {
-      "title": "Workshop 02 · Genereren — Forumtheater en de herkadering",
+      "title": "Workshop 02 · Genereren: Forumtheater en de herkadering",
       "ogTitle": "Genereren: de impasse spelen en hem opnieuw kaderen",
       "description": "De tweede workshop van Ponte em Cena. Een gespeelde impasse, een publiek dat ingrijpt, en de stap uit Frame Creation die vraagt naar welke hefboom niemand greep."
     }
