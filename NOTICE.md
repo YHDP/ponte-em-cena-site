@@ -74,7 +74,8 @@ Disclosed to visitors on `/privacidade/`.
 
 | File | Source and licence | Credit shown on the page |
 |---|---|---|
-| `assets/photos/o1b-142.jpg`, `o1b-146.jpg`, `o1b-148.jpg` | Ponte em Cena, Oficina 01 at Ampliar, São Paulo, 24 Oct 2026. Ours; participants consulted and agreed to publication (declaration of 4 Nov 2026). No person flagged as a minor. | "Oficina 01 na Ampliar, São Paulo, 24 out. 2026. Foto: Ponte em Cena." (PT, EN, NL forms) |
+| `assets/photos/o1b-142.jpg`, `o1b-146.jpg` | Ponte em Cena, Oficina 01 at Ampliar, São Paulo, 24 Oct 2026. Ours; participants consulted and agreed to publication (declaration of 4 Nov 2026). No person flagged as a minor. | "Oficina 01 na Ampliar, São Paulo, 24 out. 2026. Foto: Ponte em Cena." (PT, EN, NL forms) |
+| `assets/photos/o1b-069-cena.jpg` (home hero) | Ponte em Cena, Teatro-Jornal scene, Oficina 01 at Ampliar, 24 Oct 2026, cropped on the left. Shows recognisable faces (about thirteen). Publication stays conditional on the four checks in site-lab v7 (signed forms, ages, (in)PULSO and Ampliar approval, two possible staff members). | "Teatro-Jornal na Oficina 01, Ampliar, São Paulo, 24 out. 2026. Foto: Ponte em Cena." (PT, EN, NL forms) |
 | `assets/photos/manaus-seca.webp` | Tiago da Mota e Silva, Wikimedia Commons, **CC BY-SA 4.0**, cropped | caption under the two shores |
 | `assets/photos/spiegelwaal.webp` | Havang(nl), Wikimedia Commons, **CC0**, cropped | caption under the two shores |
 | `assets/film/ponte-em-cena-film-{pt,en,nl}.mp4` and posters | Ponte em Cena. Music "Bossa Antigua" by Kevin MacLeod (incompetech.com), **CC BY 4.0**, excerpt edited. Photo of the Waal: Klankbeeld, Wikimedia Commons, **CC BY 4.0** | caption beside the film |

@@ -650,10 +650,10 @@ footer .credit { color: rgba(255,255,255,0.5); }
 /* Invitation hero (approved lander, direction A, collage picture) */
 .pc-hero { position: relative; min-height: clamp(520px, 74vh, 780px); display: flex; align-items: center;
   padding: 0; color: #fff; background: var(--ink); overflow: hidden; }
-.pc-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%; }
-.pc-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26,26,26,.94) 0%, rgba(26,26,26,.8) 40%, rgba(26,26,26,.15) 90%); }
+.pc-hero__img { position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: 82% 55%; }
+.pc-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--ink) 0%, var(--ink) 34%, rgba(26,26,26,.9) 40%, rgba(26,26,26,0) 66%); }
 .pc .pc-hero .pc-wide { position: relative; z-index: 2; width: 100%; padding-block: clamp(48px, 8vw, 100px); }
-.pc-hero__txt { max-width: 38rem; }
+.pc-hero__txt { max-width: 25rem; }
 .pc-hero .pc-k { margin-top: 0; color: var(--gold-mid); }
 .pc-hero .pc-k::before { background: var(--gold-mid); }
 .pc .pc-hero h1 { color: #fff; font-size: clamp(2.4rem, 6.2vw, 4.4rem); line-height: 1.03; letter-spacing: -0.03em; margin: 14px 0 20px; }
@@ -668,11 +668,13 @@ footer .credit { color: rgba(255,255,255,0.5); }
 .pc-btn--ghost { border: 2px solid rgba(255,255,255,.85); color: #fff !important; padding: 12px 24px; }
 .pc-btn:hover, .pc-btn:focus-visible { box-shadow: 0 6px 20px rgba(0,0,0,.25); outline: none; }
 @media (max-width: 860px) {
-  .pc-hero { min-height: 0; align-items: flex-start; }
-  .pc-hero::after { background: rgba(26,26,26,.86); }
-  .pc .pc-hero .pc-hero__cred { position: relative; display: block; z-index: 3; right: auto; bottom: auto; max-width: none; padding: 4px clamp(20px, 4vw, 40px) 10px; text-align: left; border-radius: 0; background: rgba(26,26,26,.86); }
-  .pc .pc-hero .pc-wide { padding-block: 26px 14px; }
-  .pc-hero { flex-direction: column; align-items: stretch; justify-content: flex-start; }
+  /* phone: the scene on top, uncovered; text on a plain dark block below */
+  .pc-hero { display: flex; flex-direction: column; min-height: 0; align-items: stretch; justify-content: flex-start; }
+  .pc-hero::after { display: none; }
+  .pc-hero__img { order: 1; position: relative; width: 100%; height: min(88vw, 480px); object-position: 86% 62%; }
+  .pc .pc-hero .pc-hero__cred { order: 2; position: static; max-width: none; margin: 0; padding: 6px clamp(20px, 4vw, 40px); text-align: left; border-radius: 0; background: var(--ink); }
+  .pc .pc-hero .pc-wide { order: 3; padding-block: 20px 28px; }
+  .pc-hero__txt { max-width: none; }
   .pc .pc-hero h1 { margin: 10px 0 14px; }
   .pc .pc-hero p { font-size: 1.02rem; }
   .pc-facts { margin: 14px 0 18px; gap: 6px 18px; }
