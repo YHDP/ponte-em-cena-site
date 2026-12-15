@@ -596,7 +596,7 @@ footer .credit { color: rgba(255,255,255,0.5); }
    134 x 38). The logo box is 112 px high (ink 217 x 70.7): it leads on both
    axes at every viewport, so these sizes are fixed, not clamped. */
 .pc-strip { background: var(--white); border-bottom: 1px solid var(--rule); }
-.pc-strip__in { display: flex; align-items: center; gap: 12px 22px; padding-block: 8px; }
+.pc-strip__in { display: flex; align-items: center; gap: 12px 22px; padding-block: 6px; }
 .pc-strip__lbl { font-family: var(--font-wordmark); font-weight: 700; font-size: 0.66rem;
   letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
 .pc-strip img { display: block; width: 134px; height: auto; }
@@ -606,15 +606,29 @@ footer .credit { color: rgba(255,255,255,0.5); }
   gap: 14px 24px; padding-block: 16px; flex-wrap: wrap; }
 .pc-brand { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
 .pc-brand__logo { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); }
-.pc-brand__logo img { height: 112px; width: auto; display: block; }
+/* Logo box 112 px high (108 on phones). The file carries empty margins around its
+   ink (ink x 20..183, y 24..77 of 200x84), trimmed here with negative margins so the
+   box costs no layout space and the ink lines up with the strip. */
+.pc-brand__logo { --lh: 112px; }
+.pc-brand__logo img { height: var(--lh); width: auto; display: block;
+  margin: calc(var(--lh) * -0.27) calc(var(--lh) * -0.2) calc(var(--lh) * -0.075) calc(var(--lh) * -0.18); }
 .pc-brand__logo span { font-family: var(--font-wordmark); font-weight: 700; font-size: 1.45rem;
   letter-spacing: -0.02em; line-height: 1; }
 .pc-brand__credit { font-family: var(--font-wordmark); font-size: 0.74rem; color: var(--ink-muted-aa); }
 .pc-brand__credit a { color: var(--ink-soft); }
 .site-nav { flex-wrap: wrap; }
 @media (max-width: 640px) {
+  .pc-brand__logo { --lh: 108px; }
   .pc-brand__logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .nav__links a { padding-block: 8px; }
+  /* one compact block: logo and language switch on the first row, menu on the second */
+  .pc-head__in { padding-block: 6px 4px; gap: 0 10px; flex-wrap: wrap; align-items: center; }
+  .pc-head .site-nav { display: contents; }
+  .pc-brand { order: 1; flex: 0 1 auto; gap: 2px; }
+  .pc-head .nav__actions { order: 2; margin-left: auto; }
+  .pc-head .nav__links { order: 3; flex: 1 0 100%; gap: 0 16px; margin-top: 2px; }
+  .nav__links a { padding-block: 6px; }
+  .pc-head .lang-switcher { margin-left: 0; }
+  .pc-brand__credit { font-size: 0.66rem; }
 }
 .ft-contact { margin-top: clamp(14px, 2vw, 18px); font-family: var(--font-wordmark); font-size: 0.78rem; color: rgba(255,255,255,0.75); }
 .ft-contact a { color: #fff; }
@@ -654,10 +668,14 @@ footer .credit { color: rgba(255,255,255,0.5); }
 .pc-btn--ghost { border: 2px solid rgba(255,255,255,.85); color: #fff !important; padding: 12px 24px; }
 .pc-btn:hover, .pc-btn:focus-visible { box-shadow: 0 6px 20px rgba(0,0,0,.25); outline: none; }
 @media (max-width: 860px) {
-  .pc-hero { min-height: 600px; align-items: flex-end; }
-  .pc-hero::after { background: linear-gradient(0deg, rgba(26,26,26,.95) 0%, rgba(26,26,26,.85) 55%, rgba(26,26,26,.25) 100%); }
-  .pc .pc-hero .pc-hero__cred { max-width: 90%; bottom: 10px; }
-  .pc .pc-hero .pc-wide { padding-bottom: 92px; }
+  .pc-hero { min-height: 0; align-items: flex-start; }
+  .pc-hero::after { background: rgba(26,26,26,.86); }
+  .pc .pc-hero .pc-hero__cred { position: relative; display: block; z-index: 3; right: auto; bottom: auto; max-width: none; padding: 0 clamp(20px, 4vw, 40px) 10px; text-align: left; }
+  .pc .pc-hero .pc-wide { padding-block: 26px 14px; }
+  .pc-hero { flex-direction: column; align-items: stretch; justify-content: flex-start; }
+  .pc .pc-hero h1 { margin: 10px 0 14px; }
+  .pc .pc-hero p { font-size: 1.02rem; }
+  .pc-facts { margin: 14px 0 18px; gap: 6px 18px; }
 }
 
 /* 2026 so far */

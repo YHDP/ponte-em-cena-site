@@ -61,19 +61,19 @@
     "teatro-do-oprimido": {
       "title": "Teatro do Oprimido: fundamentos da metodologia de Augusto Boal | Ponte em Cena",
       "ogTitle": "Teatro do Oprimido: a metodologia de Augusto Boal",
-      "description": "Documento institucional sobre o Teatro do Oprimido: por que Boal o criou, o espect-ator, o papel do Curinga, as técnicas (Teatro-Jornal, Teatro-Imagem, Teatro Legislativo) e sua aplicação no Ponte em Cena.",
+      "description": "Documento institucional sobre o Teatro do Oprimido: por que Boal o criou, o espect-ator, o papel do Curinga, as técnicas (Teatro-Jornal, Teatro-Imagem, Teatro Legislativo) e sua aplicação na Ponte em Cena.",
       "ogDescription": "Por que Boal criou o método, o que é um espect-ator, e o que o Curinga faz."
     },
     "sobre": {
       "title": "Sobre o projeto: Conexões Culturais 2026 | Ponte em Cena",
-      "ogTitle": "Sobre o Ponte em Cena",
-      "description": "Quem realiza o Ponte em Cena, como o projeto nasceu e o que os 200 anos de amizade entre o Brasil e os Países Baixos têm a ver com uma sala de teatro em São Paulo.",
+      "ogTitle": "Sobre a Ponte em Cena",
+      "description": "Quem realiza a Ponte em Cena, como o projeto nasceu e o que os 200 anos de amizade entre o Brasil e os Países Baixos têm a ver com uma sala de teatro em São Paulo.",
       "ogDescription": "Regen Studio e (in)PULSO, com apoio do Consulado-Geral do Reino dos Países Baixos em São Paulo."
     },
     "contato": {
       "title": "Contato | Ponte em Cena",
-      "ogTitle": "Fale com o Ponte em Cena",
-      "description": "Como entrar em contato com o Ponte em Cena, para participar de uma oficina, propor uma parceria ou saber mais sobre o método.",
+      "ogTitle": "Fale com a Ponte em Cena",
+      "description": "Como entrar em contato com a Ponte em Cena, para participar de uma oficina, propor uma parceria ou saber mais sobre o método.",
       "ogDescription": "Para participar, propor uma parceria ou saber mais sobre o método."
     },
     "404": {
@@ -84,19 +84,19 @@
     },
     "privacidade": {
       "title": "Privacidade: o que coletamos e o que não coletamos | Ponte em Cena",
-      "ogTitle": "Privacidade no Ponte em Cena",
+      "ogTitle": "Privacidade na Ponte em Cena",
       "description": "O que o site coleta, o que não coleta, e como tratamos o material produzido nas oficinas. Sem cookies, sem rastreador de terceiros. LGPD e GDPR.",
       "ogDescription": "Sem cookies, sem rastreador de terceiros. O que coletamos, e o que fazemos com o material das oficinas."
     },
     "diagnosticar": {
       "title": "Oficina 01 · Diagnosticar: Teatro-Jornal e a leitura cruzada",
       "ogTitle": "Diagnosticar: ler a mesma história pelos dois lados",
-      "description": "A primeira oficina do Ponte em Cena. Uma notícia holandesa e uma brasileira sobre o mesmo assunto, lidas em paralelo com Teatro-Jornal, Mapeamento de Contexto e Pensamento em Cores."
+      "description": "A primeira oficina da Ponte em Cena. Uma notícia holandesa e uma brasileira sobre o mesmo assunto, lidas em paralelo com Teatro-Jornal, Mapeamento de Contexto e Pensamento em Cores."
     },
     "gerar": {
-      "title": "Oficina 02 · Gerar: Teatro Fórum e o reenquadramento",
+      "title": "Oficina 02 · Gerar: Teatro-Fórum e o reenquadramento",
       "ogTitle": "Gerar: encenar o impasse e reenquadrá-lo",
-      "description": "A segunda oficina do Ponte em Cena. Um impasse encenado, uma plateia que intervém, e o passo da Criação de Quadros que pergunta a que alavanca ninguém apelou."
+      "description": "A segunda oficina da Ponte em Cena. Um impasse encenado, uma plateia que intervém, e o passo da Criação de Quadros que pergunta a que alavanca ninguém apelou."
     }
   },
   "glossary": {
@@ -150,7 +150,7 @@
     },
     "linha-de-captura": {
       "name": "Linha de captura",
-      "description": "A frase que registra cada intervenção do Teatro Fórum: tentou [ação] apelando a [valor, ator ou alavanca]. Depois se pergunta a que ninguém apelou."
+      "description": "A frase que registra cada intervenção do Teatro-Fórum: tentou [ação] apelando a [valor, ator ou alavanca]. Depois se pergunta a que ninguém apelou."
     }
   },
   "home": {
@@ -282,13 +282,13 @@
       "text": "A água é um tema do programa dos 200 anos de amizade, e os dois países a conhecem por lados opostos.",
       "br": {
         "k": "Brasil",
-        "h": "A que falta, ou a que chega toda de uma vez",
-        "text": "Na Amazônia, o Rio Negro em Manaus chegou em outubro de 2024 à <a href=\"https://portalamazonia.com/meio-ambiente/seca-historica-rio-negro-manaus/\" target=\"_blank\" rel=\"noopener\">menor marca em 122 anos</a>. Em outubro de 2026 as notícias foram de rios do Sul do Brasil que voltaram a inundar as mesmas cidades."
+        "h": "A água que falta",
+        "text": "Na Amazônia, o Rio Negro em Manaus chegou em outubro de 2024 à <a href=\"https://portalamazonia.com/meio-ambiente/seca-historica-rio-negro-manaus/\" target=\"_blank\" rel=\"noopener\">menor marca em 122 anos</a>, e mais de 747 mil pessoas foram afetadas, segundo a Defesa Civil."
       },
       "nl": {
         "k": "Países Baixos",
         "h": "A água que precisa de espaço",
-        "text": "Em agosto de 2026 o rio Reno, na fronteira holandesa, ficou abaixo de <a href=\"https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn\" target=\"_blank\" rel=\"noopener\">um recorde de vazão mínima que valia desde 1947</a>. Em Nijmegen, o <a href=\"https://www.ruimtevoorderivier.nl/\" target=\"_blank\" rel=\"noopener\">Espaço para o Rio</a> (<em>Ruimte voor de Rivier</em>) recuou o dique do rio Waal 350 metros, e cerca de 50 casas deram lugar para abrir espaço para o rio."
+        "text": "Em agosto de 2026 o rio Reno, na fronteira holandesa, ficou abaixo de <a href=\"https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn\" target=\"_blank\" rel=\"noopener\">um recorde de vazão mínima que valia desde 1947</a>. Em Nijmegen, depois que o Waal chegou quase ao topo do dique em 1995, o dique recuou 350 metros e cerca de 50 casas em Lent foram demolidas para abrir um canal novo, a Spiegelwaal, dentro do programa <a href=\"https://www.ruimtevoorderivier.nl/\" target=\"_blank\" rel=\"noopener\">Espaço para o Rio</a> (<em>Ruimte voor de Rivier</em>). Fontes: Reformatorisch Dagblad, 26/06/2002; H+N+S Landschapsarchitecten, 08/01/2018."
       },
       "alt_br": "Rampa de barcos no Tarumã, em Manaus, durante a seca de 2023: o rio recuou e os barcos ficaram num cais muito abaixo da antiga margem.",
       "alt_nl": "O Spiegelwaal em Nijmegen, o canal lateral aberto pelo Espaço para o Rio.",
