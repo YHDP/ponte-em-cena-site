@@ -122,7 +122,7 @@
     },
     "sessao-generativa": {
       "name": "Sessão generativa",
-      "description": "No Mapeamento de Contexto, o exercício que alcança o que entrevistas não alcançam. No Ponte em Cena, o teatro é essa sessão."
+      "description": "No Mapeamento de Contexto, o exercício que alcança o que entrevistas não alcançam. Na Ponte em Cena, o teatro é essa sessão."
     },
     "camada-tacita": {
       "name": "Camada tácita e latente",
@@ -142,7 +142,7 @@
     },
     "campo": {
       "name": "Campo",
-      "description": "Passo 4: o terreno amplo de atores, valores e forças em volta do problema. No Ponte em Cena, são corpos no campo, não um mapa."
+      "description": "Passo 4: o terreno amplo de atores, valores e forças em volta do problema. Na Ponte em Cena, são corpos no campo, não um mapa."
     },
     "quadro": {
       "name": "Quadro (frame)",
@@ -176,18 +176,16 @@
       "s2": "Primeira edição da Oficina 01, Diagnosticar.",
       "d3": "24 out 2026",
       "s3": "Segunda edição da Oficina 01, na Ampliar.",
-      "d4": "27 nov 2026",
-      "s4": "Primeiro post no Instagram, em @ponteemcena.",
-      "d5": "Em breve",
-      "s5": "Novas oficinas e o método aberto, passo a passo."
+      "d4": "Em breve",
+      "s4": "Novas oficinas e o método aberto, passo a passo."
     },
     "intro": "<p><strong>O que o teatro brasileiro e o design holandês têm em comum?</strong></p>\n<p>Trocando ideias, a (in)PULSO e a Regen Studio perceberam que buscavam o mesmo objetivo com dois métodos muito diferentes. A (in)PULSO, de São Paulo, ensina Teatro do Oprimido, uma forma de teatro que já foi usada para escrever lei municipal. A Regen Studio trabalha com design participativo em cidades holandesas. Faltava uma ponte entre os dois: um método só, metade brasileiro e metade holandês.</p>\n<p>E o melhor? A Embaixada do Reino dos Países Baixos em Brasília e o Consulado-Geral em São Paulo também gostaram, e selecionaram a Ponte em Cena no <a href=\"https://www.netherlandsandyou.nl/web/brasil/sobre-nos/cultura\" target=\"_blank\" rel=\"noopener\">Conexões Culturais 2026</a>, parte do programa dos 200 anos de amizade entre o Brasil e os Países Baixos.</p>",
     "film": {
       "lang": "pt",
       "kicker": "O filme",
       "title": "E entre os dois, a água",
-      "text": "Um filme de um minuto sobre as primeiras oficinas em São Paulo: os exercícios de teatro, os métodos de design holandeses, as cenas e as palavras que os participantes escolheram. Termina para onde o projeto vai, com novas oficinas e um método que será publicado aberto, passo a passo.",
-      "aria": "Quadro final do filme: a ponte da Ponte em Cena sob a frase de apoio do Consulado-Geral do Reino dos Países Baixos em São Paulo, pelos 200 anos de amizade Brasil e Países Baixos, com os realizadores na água.",
+      "text": "Um filme de um minuto sobre as primeiras oficinas em São Paulo: os exercícios de teatro, os métodos de design holandeses, as cenas e as palavras que os participantes escolheram. Termina apontando para onde o projeto vai, com novas oficinas e um método que será publicado aberto, passo a passo.",
+      "aria": "Quadro final do filme: a ponte da Ponte em Cena sob a frase de apoio do Consulado-Geral do Reino dos Países Baixos em São Paulo, pelos 200 anos de amizade Brasil e Países Baixos, com o crédito dos realizadores sobre a água.",
       "fallback": "Seu navegador não reproduz este vídeo.",
       "download": "Baixe o filme (MP4, 5,8 MB)",
       "cap": "Texto em português na tela, sem fala. Música: \"Bossa Antigua\", de Kevin MacLeod (<a href=\"https://incompetech.com/\" target=\"_blank\" rel=\"noopener\">incompetech.com</a>), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, trecho editado. Foto do rio Waal no filme: <a href=\"https://commons.wikimedia.org/wiki/User:Klankbeeld\" target=\"_blank\" rel=\"noopener\">Klankbeeld</a>, Wikimedia Commons, CC BY 4.0."
@@ -268,13 +266,13 @@
       "img": "o1b-142",
       "pos": "45% 50%",
       "alt": "Mão desenhando um rosto a caneta num papel kraft; uma pessoa desfocada em primeiro plano.",
-      "text": "Primeiro o grupo encena a notícia. Depois põe no papel o que a cena mostrou."
+      "text": "Depois da cena, cada um desenha no papel o que viu."
     },
     "band2": {
       "img": "o1b-146",
       "pos": "60% 55%",
       "alt": "Mão escrevendo num post-it rosa sobre papel kraft, ao lado de uma foto colada, no chão da sala.",
-      "text": "Cada palavra do mosaico veio da relação de uma pessoa com a água."
+      "text": "Uma pessoa escreve uma palavra sobre a água num post-it."
     },
     "water": {
       "kicker": "O tema",
@@ -287,8 +285,8 @@
       },
       "nl": {
         "k": "Países Baixos",
-        "h": "A água que precisa de espaço",
-        "text": "Em agosto de 2026 o rio Reno, na fronteira holandesa, ficou abaixo de <a href=\"https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn\" target=\"_blank\" rel=\"noopener\">um recorde de vazão mínima que valia desde 1947</a>. Em Nijmegen, depois que o Waal chegou quase ao topo do dique em 1995, o dique recuou 350 metros e cerca de 50 casas em Lent foram demolidas para abrir um canal novo, a Spiegelwaal, dentro do programa <a href=\"https://www.ruimtevoorderivier.nl/\" target=\"_blank\" rel=\"noopener\">Espaço para o Rio</a> (<em>Ruimte voor de Rivier</em>). Fontes: Reformatorisch Dagblad, 26/06/2002; H+N+S Landschapsarchitecten, 08/01/2018."
+        "h": "A água que falta e a que precisa de espaço",
+        "text": "Em agosto de 2026 o rio Reno, na fronteira holandesa, ficou abaixo de <a href=\"https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn\" target=\"_blank\" rel=\"noopener\">um recorde de vazão mínima que valia desde 1947</a>. Em Nijmegen, depois que o Waal chegou quase ao topo do dique em 1995, o dique recuou 350 metros e cerca de 50 casas em Lent foram demolidas para abrir um canal novo, a Spiegelwaal, dentro do programa <a href=\"https://www.ruimtevoorderivier.nl/\" target=\"_blank\" rel=\"noopener\">Espaço para o Rio</a> (<em>Ruimte voor de Rivier</em>).<span class=\"pc-src\">Fontes: Reformatorisch Dagblad, 26/06/2002; H+N+S Landschapsarchitecten, 08/01/2018.</span>"
       },
       "alt_br": "Rampa de barcos no Tarumã, em Manaus, durante a seca de 2023: o rio recuou e os barcos ficaram num cais muito abaixo da antiga margem.",
       "alt_nl": "O Spiegelwaal em Nijmegen, o canal lateral aberto pelo Espaço para o Rio.",

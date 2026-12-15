@@ -170,10 +170,8 @@
       "s2": "First edition of Workshop 01, Diagnose.",
       "d3": "24 Oct 2026",
       "s3": "Second edition of Workshop 01, at Ampliar.",
-      "d4": "27 Nov 2026",
-      "s4": "First Instagram post, on @ponteemcena.",
-      "d5": "Soon",
-      "s5": "New workshops and the method published openly, step by step."
+      "d4": "Soon",
+      "s4": "New workshops and the method published openly, step by step."
     },
     "intro": "<p><strong>What do Brazilian theatre and Dutch design have in common?</strong></p>\n<p>While exchanging ideas, (in)PULSO and Regen Studio realised they had been chasing the same goal with two very different methods. (in)PULSO, from São Paulo, teaches Teatro do Oprimido, a form of theatre that has been used to write municipal law. Regen Studio practises participatory design in Dutch cities. The two methods deserved a bridge: one method, half Brazilian and half Dutch.</p>\n<p>And the best part? The Embassy of the Kingdom of the Netherlands in Brasília and the Consulate-General in São Paulo liked it too, and selected Ponte em Cena in <a href=\"https://www.netherlandsandyou.nl/web/brasil/sobre-nos/cultura\" target=\"_blank\" rel=\"noopener\">Cultural Connections 2026</a>, part of the programme for 200 years of friendship between Brazil and the Netherlands.</p>",
     "film": {
@@ -262,13 +260,13 @@
       "img": "o1b-142",
       "pos": "45% 50%",
       "alt": "A hand drawing a face in pen on kraft paper; a blurred person in the foreground.",
-      "text": "First the group plays the news. Then it puts on paper what the scene showed."
+      "text": "After the scene, each person draws what they saw."
     },
     "band2": {
       "img": "o1b-146",
       "pos": "60% 55%",
       "alt": "A hand writing on a pink post-it on kraft paper, next to a pasted photo, on the floor of the room.",
-      "text": "Every word in the mosaic came from one person's own relation to water."
+      "text": "One person writes a word about water on a post-it."
     },
     "water": {
       "kicker": "The theme",
@@ -281,8 +279,8 @@
       },
       "nl": {
         "k": "The Netherlands",
-        "h": "Water that needs room",
-        "text": "In August 2026 the Rhine at the Dutch border fell below <a href=\"https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn\" target=\"_blank\" rel=\"noopener\">a low-water record that had stood since 1947</a>. At Nijmegen, after the Waal came close to the top of the dike in 1995, the dike was moved 350 metres inland and about 50 homes in Lent were demolished to open a new channel, the Spiegelwaal, as part of <a href=\"https://www.ruimtevoorderivier.nl/\" target=\"_blank\" rel=\"noopener\">Room for the River</a> (<em>Ruimte voor de Rivier</em>). Sources: Reformatorisch Dagblad, 26 June 2002; H+N+S Landschapsarchitecten, 8 January 2018."
+        "h": "Water that runs short and water that needs room",
+        "text": "In August 2026 the Rhine at the Dutch border fell below <a href=\"https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn\" target=\"_blank\" rel=\"noopener\">a low-water record that had stood since 1947</a>. At Nijmegen, after the Waal came close to the top of the dike in 1995, the dike was moved 350 metres inland and about 50 homes in Lent were demolished to open a new channel, the Spiegelwaal, as part of <a href=\"https://www.ruimtevoorderivier.nl/\" target=\"_blank\" rel=\"noopener\">Room for the River</a> (<em>Ruimte voor de Rivier</em>).<span class=\"pc-src\">Sources: Reformatorisch Dagblad, 26 June 2002; H+N+S Landschapsarchitecten, 8 January 2018.</span>"
       },
       "alt_br": "A boat ramp in Tarumã, Manaus, during the 2023 drought: the river has pulled back and riverboats lie at a dock far below the old shore.",
       "alt_nl": "The Spiegelwaal at Nijmegen, the side channel dug for Room for the River.",
