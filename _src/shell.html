@@ -15,6 +15,10 @@
 
   Realização: Regen Studio · (in)PULSO. Apoio: Reino dos Países Baixos
   · 200 Anos de Amizade Brasil–Países Baixos.
+
+  Chrome (funder strip, header, footer) and the blog's page parts live once in
+  _src/parts/ and are pulled in by tools/build.py (PART includes, T copy keys
+  from _src/strings/<lang>.json).
 -->
 <html lang="{{HTML_LANG}}" data-langs="{{AVAILABLE_LANGS}}" data-langs-planned="{{PLANNED_LANGS}}">
 <head>
@@ -64,40 +68,14 @@
 
 <a class="skip-link" href="#main-content">{{S_SKIP}}</a>
 
-<div class="grad"></div>
-
-<header class="site-head">
-  <div class="wrap site-head__in">
-    <a class="site-head__brand" href="{{HOME}}" aria-label="Ponte em Cena">
-      <img src="{{P}}assets/ponte-logo-color.svg" width="200" height="84" alt="">
-      <span>Ponte em Cena</span>
-    </a>
-    <nav class="site-nav" aria-label="{{S_NAV_LABEL}}">
-      <ul class="nav__links">{{NAV}}</ul>
-      <div class="nav__actions">{{SWITCHER}}</div>
-    </nav>
-  </div>
-</header>
+{{PART:funders}}
+{{PART:header}}
 
 <main id="main-content">
 {{CONTENT}}
 </main>
 
-<footer>
-  <div class="wrap">
-    <!-- No funder band and no project mark here (removed 2026-08-11). The
-         mandatory funder co-brand zone lives in the hero instead; see
-         _src/pages/<lang>/home.html and the .hero .apoio-row block in
-         styles.css. Do not delete it from there without putting it somewhere
-         else: BRAND.md makes the zone mandatory on every outward artifact. -->
-    <div class="ft">
-      <span class="meta">{{S_FOOTER_META}}</span>
-      <nav class="ft-links" aria-label="{{S_FOOTER_NAV}}">{{FOOTER_LINKS}}</nav>
-    </div>
-    <p class="updated">{{S_UPDATED}} <time datetime="{{UPDATED_ISO}}">{{UPDATED_HUMAN}}</time>
-      <span class="credit">· {{S_CREDIT}}</span></p>
-  </div>
-</footer>
+{{PART:footer}}
 
 <script src="{{P}}assets/js/i18n.js" defer></script>
 <script src="{{P}}assets/js/panels.js" defer></script>

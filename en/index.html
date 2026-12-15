@@ -15,6 +15,10 @@
 
   Realização: Regen Studio · (in)PULSO. Apoio: Reino dos Países Baixos
   · 200 Anos de Amizade Brasil–Países Baixos.
+
+  Chrome (funder strip, header, footer) and the blog's page parts live once in
+  _src/parts/ and are pulled in by tools/build.py (PART includes, T copy keys
+  from _src/strings/<lang>.json).
 -->
 <html lang="en" data-langs="pt en nl" data-langs-planned="">
 <head>
@@ -28,7 +32,7 @@
      that changes. Same reason X-Content-Type-Options is not here either. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://uemspezaqxmkhenimwuf.supabase.co; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self'">
 <meta name="author" content="Ponte em Cena">
-<title>Ponte em Cena — cultural exchange Brazil ⇄ Netherlands</title>
+<title>Ponte em Cena: cultural exchange Brazil ⇄ Netherlands</title>
 <meta name="description" content="Ponte em Cena is a cultural exchange methodology between Brazil and the Netherlands, crossing Augusto Boal's Theatre of the Oppressed with Dutch design methods. A series of workshops through 2026.">
 
 <link rel="canonical" href="https://ponte-em-cena.com.br/en/">
@@ -44,16 +48,16 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="Ponte em Cena">
-<meta property="og:title" content="Ponte em Cena — cultural exchange Brazil ⇄ Netherlands">
+<meta property="og:title" content="Ponte em Cena: cultural exchange Brazil ⇄ Netherlands">
 <meta property="og:description" content="A cultural exchange methodology between Brazil and the Netherlands. Theatre of the Oppressed meeting Dutch design.">
 <meta property="og:url" content="https://ponte-em-cena.com.br/en/">
 <meta property="og:image" content="https://ponte-em-cena.com.br/assets/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ponte em Cena — Cultural Connections 2026 — truss bridge running green (Brazil) to gold (the meeting point) to orange (Netherlands)">
+<meta property="og:image:alt" content="Ponte em Cena, Cultural Connections 2026: a truss bridge running green (Brazil) to gold (the meeting point) to orange (Netherlands)">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ponte em Cena — cultural exchange Brazil ⇄ Netherlands">
+<meta name="twitter:title" content="Ponte em Cena: cultural exchange Brazil ⇄ Netherlands">
 <meta name="twitter:description" content="A cultural exchange methodology between Brazil and the Netherlands. Theatre of the Oppressed meeting Dutch design.">
 <meta name="twitter:image" content="https://ponte-em-cena.com.br/assets/og-image.png">
 
@@ -62,20 +66,28 @@
 <link rel="stylesheet" href="../ponte-tokens.css">
 <link rel="stylesheet" href="../styles.css">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ponte-em-cena.com.br/#organization","name":"Ponte em Cena","url":"https://ponte-em-cena.com.br/","description":"Metodologia de intercâmbio cultural entre o Brasil e os Países Baixos, cruzando o Teatro do Oprimido com métodos holandeses de design.","foundingDate":"2026","areaServed":["BR","NL"],"sameAs":["https://www.instagram.com/ponteemcena/"],"member":[{"@type":"Organization","name":"Regen Studio","url":"https://regenstudio.world"},{"@type":"Organization","name":"(in)PULSO","url":"https://inpulso.art.br/"}],"funder":{"@type":"Organization","name":"Consulado-Geral do Reino dos Países Baixos em São Paulo","alternateName":"Conexões Culturais 2026 · 200 Anos de Amizade Brasil–Países Baixos"}},{"@type":"WebSite","@id":"https://ponte-em-cena.com.br/#website","url":"https://ponte-em-cena.com.br/","name":"Ponte em Cena","inLanguage":"en","publisher":{"@id":"https://ponte-em-cena.com.br/#organization"}},{"@type":"WebPage","@id":"https://ponte-em-cena.com.br/en/#webpage","url":"https://ponte-em-cena.com.br/en/","name":"Ponte em Cena — cultural exchange Brazil ⇄ Netherlands","description":"Ponte em Cena is a cultural exchange methodology between Brazil and the Netherlands, crossing Augusto Boal's Theatre of the Oppressed with Dutch design methods. A series of workshops through 2026.","inLanguage":"en","isPartOf":{"@id":"https://ponte-em-cena.com.br/#website"},"about":{"@id":"https://ponte-em-cena.com.br/#organization"},"dateModified":"2026-09-26","speakable":{"@type":"SpeakableSpecification","cssSelector":[".hero .lede",".page-head .lede"]}},{"@type":"Person","@id":"https://ponte-em-cena.com.br/#isaac","name":"Isaac Medeiros","jobTitle":"Actor, theatre teacher and Curinga","affiliation":{"@type":"Organization","name":"(in)PULSO"}},{"@type":"Person","@id":"https://ponte-em-cena.com.br/#yvo","name":"Yvo Hunink","jobTitle":"Design thinking specialist","affiliation":{"@type":"Organization","name":"Regen Studio"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ponte-em-cena.com.br/#organization","name":"Ponte em Cena","url":"https://ponte-em-cena.com.br/","description":"Metodologia de intercâmbio cultural entre o Brasil e os Países Baixos, cruzando o Teatro do Oprimido com métodos holandeses de design.","foundingDate":"2026","areaServed":["BR","NL"],"sameAs":["https://www.instagram.com/ponteemcena/"],"member":[{"@type":"Organization","name":"Regen Studio","url":"https://regenstudio.world"},{"@type":"Organization","name":"(in)PULSO","url":"https://inpulso.art.br/"}],"funder":{"@type":"Organization","name":"Consulado-Geral do Reino dos Países Baixos em São Paulo","alternateName":"Conexões Culturais 2026 · 200 Anos de Amizade Brasil–Países Baixos"}},{"@type":"WebSite","@id":"https://ponte-em-cena.com.br/#website","url":"https://ponte-em-cena.com.br/","name":"Ponte em Cena","inLanguage":"en","publisher":{"@id":"https://ponte-em-cena.com.br/#organization"}},{"@type":"WebPage","@id":"https://ponte-em-cena.com.br/en/#webpage","url":"https://ponte-em-cena.com.br/en/","name":"Ponte em Cena: cultural exchange Brazil ⇄ Netherlands","description":"Ponte em Cena is a cultural exchange methodology between Brazil and the Netherlands, crossing Augusto Boal's Theatre of the Oppressed with Dutch design methods. A series of workshops through 2026.","inLanguage":"en","isPartOf":{"@id":"https://ponte-em-cena.com.br/#website"},"about":{"@id":"https://ponte-em-cena.com.br/#organization"},"dateModified":"2026-12-15","speakable":{"@type":"SpeakableSpecification","cssSelector":[".pc-hero .lede",".page-head .lede"]}},{"@type":"Person","@id":"https://ponte-em-cena.com.br/#isaac","name":"Isaac Medeiros","jobTitle":"Actor, theatre teacher and Curinga","affiliation":{"@type":"Organization","name":"(in)PULSO"}},{"@type":"Person","@id":"https://ponte-em-cena.com.br/#yvo","name":"Yvo Hunink","jobTitle":"Design thinking specialist","affiliation":{"@type":"Organization","name":"Regen Studio"}}]}</script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
 
-<div class="grad"></div>
-
-<header class="site-head">
-  <div class="wrap site-head__in">
-    <a class="site-head__brand" href="/en/" aria-label="Ponte em Cena">
-      <img src="../assets/ponte-logo-color.svg" width="200" height="84" alt="">
-      <span>Ponte em Cena</span>
-    </a>
+<div class="pc-strip">
+  <div class="pc-wide pc-strip__in" role="group" aria-label="Institutional support">
+    <span class="pc-strip__lbl">Apoio:</span>
+    <img class="pc-strip__200" src="../assets/nl-200anos-pt.webp" width="450" height="281" alt="200 Years of Friendship Brazil and the Netherlands">
+    <img class="pc-strip__rijk" src="../assets/nl-rijksoverheid-pt.svg" width="600" height="170" alt="Kingdom of the Netherlands">
+  </div>
+</div>
+<header class="pc-head">
+  <div class="pc-wide pc-head__in">
+    <div class="pc-brand">
+      <a class="pc-brand__logo" href="/en/" aria-label="Ponte em Cena">
+        <img src="../assets/ponte-logo-color.svg" width="200" height="84" alt="">
+        <span>Ponte em Cena</span>
+      </a>
+      <p class="pc-brand__credit">Made by <a href="https://inpulso.art.br/" target="_blank" rel="noopener">(in)PULSO</a> · <a href="https://regenstudio.world" target="_blank" rel="noopener">Regen Studio</a></p>
+    </div>
     <nav class="site-nav" aria-label="Main navigation">
       <ul class="nav__links"><li><a href="/en/metodologia/">Methodology</a></li><li><a href="/en/oficinas/">Workshops</a></li><li><a href="/en/sobre/">About</a></li><li><a href="/en/contato/">Contact</a></li></ul>
       <div class="nav__actions"><div class="lang-switcher" role="group" aria-label="Language"><svg class="lang-switcher__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg><a href="/" class="lang-switcher__link" data-lang="pt" hreflang="pt-BR">PT</a><span class="lang-switcher__sep">|</span><a href="/en/" class="lang-switcher__link lang-switcher__link--active" data-lang="en" aria-current="true" hreflang="en">EN</a><span class="lang-switcher__sep">|</span><a href="/nl/" class="lang-switcher__link" data-lang="nl" hreflang="nl">NL</a></div></div>
@@ -84,119 +96,157 @@
 </header>
 
 <main id="main-content">
-<header class="hero">
-  <div class="wrap">
-    <img class="logo" src="../assets/ponte-logo-color.svg" width="200" height="84" alt="">
-    <div class="kicker">Cultural Connections 2026 · 200 Years of Friendship NL ⇄ BR</div>
-    <h1>Ponte em Cena</h1>
-    <p class="lede">A cultural bridge between <strong>Brazil</strong> and the
-      <strong>Netherlands</strong>, built from both ends at once.</p>
-    <div class="apoio-block">
-      <span class="selo">Selected project</span>
-      <p class="apoio-claim">Selected in the <strong>Cultural Connections 2026</strong>
-      call by the Embassy and the Consulate-General of the Kingdom of the
-      Netherlands. The two countries mark two hundred years of relations this
-      year.</p>
-      <div class="apoio-row" role="group" aria-label="Institutional support">
-        <span class="lbl">Supported by</span>
-        <img class="fnd-200" src="../assets/nl-200anos-pt.webp" width="450" height="281"
-             alt="200 Years of Friendship Brazil — Netherlands">
-        <img class="fnd-rijk" src="../assets/nl-rijksoverheid-pt.svg" width="600" height="170"
-             alt="Kingdom of the Netherlands">
-      </div>
-    </div>
-  </div>
-</header>
-
-<section class="concept" data-section="conceito">
-  <div class="wrap">
-    <h2 class="eyebrow">The idea</h2>
-    <div class="prose" style="margin-bottom: clamp(24px,4vw,40px)">
-      <p>Ponte em Cena is a <strong>cultural exchange methodology</strong>
-      between Brazil and the Netherlands, a way of working through the questions
-      that tie the two countries together. The encounter crosses
-      <strong><span lang="pt-BR">Teatro do Oprimido</span> <span class="xlate">(Theatre of the Oppressed)</span></strong> with Dutch
-      <strong>design</strong> methods: one tradition makes the relationship
-      visible, the other makes the process visible.</p>
-      <p>What comes out is not a report about someone else's culture. It is a
-      <strong>shared agenda</strong> neither side would have written alone.</p>
-      <p style="margin-top: clamp(18px,2.6vw,26px)">
-        <a class="cta cta--inline" href="../en/metodologia/" data-track="home-metodologia">How the method works</a>
-      </p>
-    </div>
-    <div class="twin">
-      <div class="side nl">
-        <h3>Side · Netherlands</h3>
-        <p>Poldermodel, consensus built from the ground up. It exposes the
-        invisible structures of process.</p>
-      </div>
-      <div class="side br">
-        <h3>Side · Brazil</h3>
-        <p>Theatre of the Oppressed, embodied action. It exposes the invisible
-        structures of relationship.</p>
-      </div>
-    </div>
-  </div>
+<div class="pc">
+<section class="pc-hero">
+<img class="pc-hero__img" src="../assets/photos/o1b-148.jpg" width="1400" height="933" fetchpriority="high" alt="A participant leaning over kraft paper, sticking a post-it among coloured cut-outs.">
+<div class="pc-wide"><div class="pc-hero__txt">
+<p class="pc-k">Ponte em Cena · Cultural Connections 2026</p>
+<h1>Bring a workshop to your group</h1>
+<p class="lede">A cultural bridge between Brazil and the Netherlands, built from both sides at once. Body first, then language: in 2.5 hours the group reads a news story, plays it and records what it saw, and leaves with material to use.</p>
+<ul class="pc-facts"><li>12 to 24 people</li><li>2h30</li><li>In Portuguese</li><li>Free to take part</li></ul>
+<a class="pc-btn pc-btn--yel" href="mailto:contato@ponte-em-cena.com.br?subject=I%20want%20to%20bring%20the%20workshop%20to%20my%20group" data-track="home-hero-mail">contato@ponte-em-cena.com.br</a> <a class="pc-btn pc-btn--ghost" href="#metodo" data-track="home-hero-metodo">How it works</a>
+</div></div>
+<p class="pc-hero__cred">Workshop 01 at Ampliar, São Paulo, 24 Oct 2026. Photo: Ponte em Cena.</p>
 </section>
-
-<section class="announce" data-section="anuncio">
-  <div class="wrap">
-    <div class="yr" aria-hidden="true">2026</div>
-    <h2>Two centuries, three workshops</h2>
-    <p>In 2026 Brazil and the Netherlands complete two hundred years of
-    diplomatic relations. Three workshops across the year, from diagnosis to
-    decision. The subject of each cycle is set together with the Consulate.</p>
-    <a class="cta" href="../en/oficinas/" data-track="home-oficinas">The three workshops</a>
-    <a class="cta cta--ghost" href="../en/metodologia/" data-track="home-metodologia">The methodology</a>
-    <p class="forum">Next: a water forum. No date or place yet; we are gathering
-    interest. Want to take part? Write to us.</p>
-    <a class="cta" href="mailto:contato@ponte-em-cena.com.br?subject=Water%20forum" data-track="home-forum">contato@ponte-em-cena.com.br</a>
-  </div>
+<section class="pc-wide pc-tempo-sec" aria-labelledby="tempo-t">
+<p class="pc-k" id="tempo-t">2026 so far</p>
+<ol class="pc-tempo">
+<li><b>7 May 2026</b><span>Proposal approved in the Cultural Connections 2026 call.</span></li>
+<li><b>31 Aug 2026</b><span>First edition of Workshop 01, Diagnose.</span></li>
+<li><b>24 Oct 2026</b><span>Second edition of Workshop 01, at Ampliar.</span></li>
+<li><b>27 Nov 2026</b><span>First Instagram post, on @ponteemcena.</span></li>
+<li><b>Soon</b><span>New workshops and the method published openly, step by step.</span></li>
+</ol>
 </section>
+<div class="pc-col" id="sobre-o-projeto">
+<img class="pc-truss" src="../assets/parts/truss.svg" alt="" width="1270" height="100">
+<p><strong>What do Brazilian theatre and Dutch design have in common?</strong></p>
+<p>While exchanging ideas, (in)PULSO and Regen Studio realised they had been chasing the same goal with two very different methods. (in)PULSO, from São Paulo, teaches Teatro do Oprimido, a form of theatre that has been used to write municipal law. Regen Studio practises participatory design in Dutch cities. The two methods deserved a bridge: one method, half Brazilian and half Dutch.</p>
+<p>And the best part? The Embassy of the Kingdom of the Netherlands in Brasília and the Consulate-General in São Paulo liked it too, and selected Ponte em Cena in <a href="https://www.netherlandsandyou.nl/web/brasil/sobre-nos/cultura" target="_blank" rel="noopener">Cultural Connections 2026</a>, part of the programme for 200 years of friendship between Brazil and the Netherlands.</p>
+</div>
+<section class="pc-film pc-bleed" aria-labelledby="pc-film-title">
+<div class="pc-film__in">
+<div class="pc-film__media">
+<video controls preload="none" playsinline poster="../assets/film/film-poster-en.webp" width="720" height="1280" aria-label="Closing frame of the film: the Ponte em Cena bridge under the line 'Supported by the Consulate-General of the Kingdom of the Netherlands in São Paulo, for 200 years of Brazil–Netherlands friendship', with 'Made by (in)PULSO and Regen Studio' in the water.">
+<source src="../assets/film/ponte-em-cena-film-en.mp4" type="video/mp4">
+<p>Your browser cannot play this video. <a href="../assets/film/ponte-em-cena-film-en.mp4" download>Download the film (MP4, 5.8 MB)</a></p>
+</video>
+</div>
+<div class="pc-film__text">
+<p class="pc-k">The film</p>
+<h2 id="pc-film-title">Between the two, the water</h2>
+<p>A one-minute film about the first workshops in São Paulo: the theatre exercises, the Dutch design methods, the scenes and the words the participants chose. It ends where the project goes next, with new workshops and a method that will be published openly, step by step.</p>
+<p class="pc-film__cap"><a href="../assets/film/ponte-em-cena-film-en.mp4" download>Download the film (MP4, 5.8 MB)</a>. English text on screen, no spoken words. Music: "Bossa Antigua" by Kevin MacLeod (<a href="https://incompetech.com/" target="_blank" rel="noopener">incompetech.com</a>), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, excerpt edited. Photo of the Waal in the film: <a href="https://commons.wikimedia.org/wiki/User:Klankbeeld" target="_blank" rel="noopener">Klankbeeld</a>, Wikimedia Commons, CC BY 4.0.</p>
+</div>
+</div>
+</section>
+<div class="pc-col" id="metodo">
+<p class="pc-k">The method</p>
+<h2>What Ponte em Cena is</h2>
+<p>The name means <em>bridge in scene</em> in Portuguese. Its Brazilian half is the Teatro do Oprimido (Theatre of the Oppressed) of Augusto Boal, who began at the Teatro de Arena in São Paulo and shaped the method in exile from 1971. At its core sits the <em>spect-actor</em>: someone from the audience who steps onto the stage to change what happens next. In the 1990s Boal, then a city councillor in Rio de Janeiro, used scenes played by communities to draft real city law.</p>
+<p>Its Dutch half is participatory design. These methods come from <a href="https://www.tudelft.nl/" target="_blank" rel="noopener">TU Delft</a>, <a href="https://www.tue.nl/" target="_blank" rel="noopener">TU Eindhoven</a> and organisational consulting, and Dutch companies and governments use them to work out problems with the people who live them. Regen Studio has worked with them for years, for example with energy communities.</p>
+<p class="pc-bridge__hint">Each step pairs one exercise from each side. Click an exercise to read how it works.</p>
+<table class="pc-bridge">
+<thead><tr><th class="pc-br" scope="col">From Brazil<span>Teatro do Oprimido</span></th><th class="pc-nl" scope="col">From the Netherlands<span>Participatory design</span></th></tr></thead>
+<tbody>
+<tr class="pc-step"><td colspan="2"><span><b>1</b>Diagnose: what is going on?</span></td></tr>
+<tr><td class="pc-br" data-side="From Brazil"><button type="button" class="pc-ex" popovertarget="pc-pop-jornal">Teatro-Jornal</button><p>A news story becomes a scene, played with the body.</p></td>
+<td class="pc-nl" data-side="From the Netherlands"><button type="button" class="pc-ex" popovertarget="pc-pop-context">Context mapping</button><p>Each person maps their own relation to the topic.</p><button type="button" class="pc-ex" popovertarget="pc-pop-cores">Pensamento em Cores</button><p>The group names which way of changing is at work, and which is missing.</p></td></tr>
+<tr class="pc-step"><td colspan="2"><span><b>2</b>Generate: what else could happen?</span></td></tr>
+<tr><td class="pc-br" data-side="From Brazil"><button type="button" class="pc-ex" popovertarget="pc-pop-forum">Teatro-Fórum</button><p>Anyone watching can step in and change the scene.</p></td>
+<td class="pc-nl" data-side="From the Netherlands"><button type="button" class="pc-ex" popovertarget="pc-pop-frame">Frame creation</button><p>When a problem will not move, change the question instead of the answer.</p></td></tr>
+<tr class="pc-step"><td colspan="2"><span><b>3</b>Decide: what do we propose?</span></td></tr>
+<tr><td class="pc-br" data-side="From Brazil"><button type="button" class="pc-ex" popovertarget="pc-pop-legislativo">Teatro Legislativo</button><p>The scenes become a concrete proposal, for use outside the room.</p></td>
+<td class="pc-nl" data-side="From the Netherlands"><button type="button" class="pc-ex" popovertarget="pc-pop-codesign">Co-design</button><p>The proposal is shaped with the participants of the earlier steps.</p></td></tr>
+</tbody></table>
+<div class="pc-pops">
+<div popover id="pc-pop-jornal" class="pc-pop pc-pop--br"><button type="button" class="pc-pop__x" popovertarget="pc-pop-jornal" popovertargetaction="hide" aria-label="Close">&times;</button><p class="pc-pop__k">From Brazil &middot; step 1</p><h3>Teatro-Jornal (Newspaper Theatre)</h3><p>Boal developed it at the Teatro de Arena around 1970, when the military regime controlled the press. A group takes a news article, reads it aloud and plays it as a scene. Once the story is in bodies, the group sees what the article chose to tell and what it left out.</p><p>In the first workshops the news was about water, from Brazil and from the Netherlands.</p></div>
+<div popover id="pc-pop-context" class="pc-pop pc-pop--nl"><button type="button" class="pc-pop__x" popovertarget="pc-pop-context" popovertargetaction="hide" aria-label="Close">&times;</button><p class="pc-pop__k">From the Netherlands &middot; step 1</p><h3>Context mapping</h3><p>In an interview people say what sits on the surface, while what they know, feel and dream lies underneath. So participants first make something, a collage around one question, and talk about it afterwards.</p><p>Developed at <a href="https://www.tudelft.nl/" target="_blank" rel="noopener">TU Delft</a> by Froukje Sleeswijk Visser and Pieter Jan Stappers, with Liz Sanders. The founding paper appeared in <a href="https://doi.org/10.1080/15710880500135987" target="_blank" rel="noopener"><em>CoDesign</em></a> in 2005.</p></div>
+<div popover id="pc-pop-cores" class="pc-pop pc-pop--nl"><button type="button" class="pc-pop__x" popovertarget="pc-pop-cores" popovertargetaction="hide" aria-label="Close">&times;</button><p class="pc-pop__k">From the Netherlands &middot; step 1</p><h3>Pensamento em Cores (colour thinking)</h3><p>Each colour is one way change happens. The group reads which colour drives a scene and which never appears. The missing colour usually says the most.</p><ul class="pc-cores" aria-label="The seven colours of change"><li style="--c:#8B5CA8"><span>Power</span></li><li style="--c:#2F80B8"><span>Planning</span></li><li style="--c:#EBC700"><span>Negotiation</span></li><li style="--c:#E2741C"><span>Development</span></li><li style="--c:#C8423A"><span>Reward</span></li><li style="--c:#2E8B4E"><span>Learning</span></li><li style="--c:#FFFFFF"><span>Transformation</span></li></ul><p>Called <em>kleurendenken</em> in Dutch, it starts from the five colours of change that Léon de Caluwé and Hans Vermaak described in <em>Leren Veranderen</em> (1999). Ponte em Cena works with an extended set of seven.</p></div>
+<div popover id="pc-pop-forum" class="pc-pop pc-pop--br"><button type="button" class="pc-pop__x" popovertarget="pc-pop-forum" popovertargetaction="hide" aria-label="Close">&times;</button><p class="pc-pop__k">From Brazil &middot; step 2</p><h3>Teatro-Fórum (Forum Theatre)</h3><p>A short scene shows a problem that ends badly. Then it is played again, and anyone in the audience can stop it, take the place of a character and try another way out. Each attempt shows which levers people reach for, and which they never touch.</p></div>
+<div popover id="pc-pop-frame" class="pc-pop pc-pop--nl"><button type="button" class="pc-pop__x" popovertarget="pc-pop-frame" popovertargetaction="hide" aria-label="Close">&times;</button><p class="pc-pop__k">From the Netherlands &middot; step 2</p><h3>Frame creation</h3><p>When a problem resists every solution, the group stops polishing answers and looks for a new way to frame the problem. In Ponte em Cena it is the partner of Forum Theatre: the interventions on stage show which frame the group is stuck in.</p><p>Kees Dorst's method from <a href="https://www.tue.nl/" target="_blank" rel="noopener">TU Eindhoven</a>, published as <a href="https://doi.org/10.7551/mitpress/10096.001.0001" target="_blank" rel="noopener"><em>Frame Innovation</em></a> (MIT Press, 2015).</p></div>
+<div popover id="pc-pop-legislativo" class="pc-pop pc-pop--br"><button type="button" class="pc-pop__x" popovertarget="pc-pop-legislativo" popovertargetaction="hide" aria-label="Close">&times;</button><p class="pc-pop__k">From Brazil &middot; step 3</p><h3>Teatro Legislativo (Legislative Theatre)</h3><p>Here the scenes lead to a proposal. Boal took this step himself in Rio de Janeiro in the 1990s: as a city councillor (<em>vereador</em>) he used scenes played by communities to draft real city law.</p></div>
+<div popover id="pc-pop-codesign" class="pc-pop pc-pop--nl"><button type="button" class="pc-pop__x" popovertarget="pc-pop-codesign" popovertargetaction="hide" aria-label="Close">&times;</button><p class="pc-pop__k">From the Netherlands &middot; step 3</p><h3>Co-design</h3><p>For the last step neither side brings a ready-made exercise. The proposal is shaped together with the participants who made the scenes, so it stays close to what the scenes showed.</p></div>
+</div>
+</div>
+<div class="pc-band pc-bleed">
+<img src="../assets/photos/o1b-142.jpg" loading="lazy" width="1400" height="933" alt="A hand drawing a face in pen on kraft paper; a blurred person in the foreground." style="object-position:45% 50%">
+<p>First the group plays the news. Then it puts on paper what the scene showed.<small>Workshop 01 at Ampliar, São Paulo, 24 Oct 2026. Photo: Ponte em Cena.</small></p>
+</div>
+<div class="pc-col" id="agua">
+<p class="pc-k">The theme</p>
+<h2>Why water</h2>
+<p>Water is a theme of the 200 years of friendship programme, and the two countries know it from opposite sides.</p>
+</div>
+<div class="pc-wide">
+<div class="pc-split">
+<div><p class="pc-split__k">Brazil</p><h3>Too little, or all at once</h3><p>On the Amazon, the Rio Negro at Manaus dropped in October 2024 to <a href="https://portalamazonia.com/meio-ambiente/seca-historica-rio-negro-manaus/" target="_blank" rel="noopener">its lowest level in 122 years</a>. In October 2026 the news turned to rivers in the south of Brazil that flooded the same towns again.</p></div>
+<div><p class="pc-split__k">The Netherlands</p><h3>Water that needs room</h3><p>In August 2026 the Rhine at the Dutch border fell below <a href="https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn" target="_blank" rel="noopener">a low-water record that had stood since 1947</a>. At Nijmegen, <a href="https://www.ruimtevoorderivier.nl/" target="_blank" rel="noopener">Room for the River</a> moved the dike along the Waal 350 metres inland, and about 50 homes made way to give the river space.</p></div>
+</div>
+</div>
+<div class="pc-col">
+<figure class="pc-shores">
+<div class="pc-shores__row">
+<span class="pc-shores__tri pc-shores__tri--br"><img loading="lazy" src="../assets/photos/manaus-seca.webp" alt="A boat ramp in Tarumã, Manaus, during the 2023 drought: the river has pulled back and riverboats lie at a dock far below the old shore." width="800" height="688"></span>
+<img class="pc-shores__bridge" src="../assets/parts/bridge.svg" alt="" width="890" height="520">
+<span class="pc-shores__tri pc-shores__tri--nl"><img loading="lazy" src="../assets/photos/spiegelwaal.webp" alt="The Spiegelwaal at Nijmegen, the side channel dug for Room for the River." width="800" height="688"></span>
+</div>
+<figcaption><span>Tarumã, Manaus, 2023: in the drought the river pulled back and left the boat ramp high above the water. Photo: <a href="https://commons.wikimedia.org/wiki/File:Doca_no_bairro_do_Tarum%C3%A3,_em_Manaus,_durante_seca_de_2023._Ao_fundo,_%C3%A9_poss%C3%ADvel_observar_um_banco_de_areia_onde_antes_s%C3%B3_havia_rio.jpg" target="_blank" rel="noopener">Tiago da Mota e Silva</a>, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped.</span><span>Spiegelwaal, Nijmegen, May 2016: the side channel dug for Room for the River, with the new city island beside it. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spiegelwaal_03_met_stadseiland.JPG" target="_blank" rel="noopener">Havang(nl)</a>, Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>, cropped.</span></figcaption>
+</figure>
+</div>
+<div class="pc-col">
+<p class="pc-k">São Paulo, 2026</p>
+<h2>The first workshops</h2>
+<p><strong>São Paulo</strong> · more than 50 participants · workshops on 31 August and 24 October, the October one at <a href="https://www.institutoampliar.org.br/" target="_blank" rel="noopener">Ampliar</a></p>
+<p>The context mapping produced a wall of keywords, each from one person's own relation to water: <em>vida</em> and <em>sobrevivência</em> (life, survival), <em>seca</em> (drought), <em>cachoeira</em> and <em>calmaria</em> (waterfall, calm), <em>igualdade</em> (equality, said about the beach), <em>lembrança</em> and <em>infância</em> (memory, childhood), <em>chuva</em> (rain), <em>desperdício</em> (waste), <em>fé</em> and <em>esperança</em> (faith, hope). The younger group added <em>alagamento</em> (flooding) and <em>liberdade</em> (freedom).</p>
+<p>In the scenes, the news stories turned into lively town-hall meetings, with participants standing up and fighting for their rights.</p>
+</div>
+<div class="pc-band pc-bleed">
+<img src="../assets/photos/o1b-146.jpg" loading="lazy" width="1400" height="933" alt="A hand writing on a pink post-it on kraft paper, next to a pasted photo, on the floor of the room." style="object-position:60% 55%">
+<p>Every word in the mosaic came from one person's own relation to water.<small>Workshop 01 at Ampliar, São Paulo, 24 Oct 2026. Photo: Ponte em Cena.</small></p>
+</div>
+<div class="pc-col">
+<p>New workshops are in preparation. Dates and places appear here as soon as they are fixed. <a href="../en/oficinas/" data-track="home-oficinas">See the workshops</a>.</p>
+<img class="pc-truss" src="../assets/parts/truss.svg" alt="" width="1270" height="100">
+</div>
+<section class="pc-call pc-bleed" id="contato-grupo">
+<div class="pc-call__in">
+<h2>Have a group? Bring the workshop to it.</h2>
+<p>We work with groups that already exist: classes, collectives, cultural programmes, teams and communities. 12 to 24 people, a 2.5-hour session, in Portuguese. Taking part is free.</p>
+<a class="pc-btn pc-btn--yel" href="mailto:contato@ponte-em-cena.com.br?subject=I%20want%20to%20bring%20the%20workshop%20to%20my%20group" data-track="home-call">Get in touch</a>
+<p class="pc-call__forum">Next: a water forum. No date or place yet; we are gathering interest. Want to take part? Write to us: <a href="mailto:contato@ponte-em-cena.com.br?subject=Water%20forum" data-track="home-forum">contato@ponte-em-cena.com.br</a></p>
+<small>For anyone under 18, photos and recordings need the permission of a parent or guardian.</small>
+</div>
+</section>
+<div class="pc-col" id="redes">
+<p class="pc-k">On Instagram</p>
+<h2>Follow Ponte em Cena</h2>
+<div class="pc-ig">
+<img class="pc-ig__icon" src="../assets/parts/ponte-icon.webp" alt="" width="96" height="96">
+<div class="pc-ig__side">
+<p class="pc-ig__handle">@ponteemcena</p>
+<p>What comes out of the workshops appears here: the scenes, the mosaics and the words people chose, in Portuguese.</p>
+<p><a class="pc-ig__btn" href="https://www.instagram.com/ponteemcena/" target="_blank" rel="noopener" data-track="home-instagram">Follow @ponteemcena</a></p>
+</div>
+</div>
+</div>
+</div>
 
 <!-- IG:START -->
 <!-- Instagram gallery. Generated by scripts/fetch-instagram.mjs into the BUILT
      page; tools/build.py preserves whatever the script last wrote here. Empty
      until the @ponteemcena token is minted. -->
 <!-- IG:END -->
-
-<section class="partners" data-section="realizacao">
-  <div class="wrap">
-    <h2 class="eyebrow">Produced by</h2>
-    <div class="makers">
-      <a class="maker-pill" href="https://regenstudio.world" target="_blank" rel="noopener noreferrer" data-track="partner-regen">
-        <img class="mlogo" src="../assets/regen-logo.svg" width="110" height="98" alt="Regen Studio">
-        <span class="mtxt">
-          <span class="mrole">Produced by · Dutch lead</span>
-          <span class="mname">Regen Studio</span>
-        </span>
-        <span class="mext" aria-hidden="true">↗</span>
-      </a>
-      <a class="maker-pill" href="https://inpulso.art.br/" target="_blank" rel="noopener noreferrer" data-track="partner-inpulso">
-        <img class="mlogo" src="../assets/inpulso-logo-color.png" width="822" height="229" alt="(in)PULSO">
-        <span class="mtxt">
-          <span class="mrole">Produced by · Brazilian lead</span>
-          <span class="mname">(in)PULSO</span>
-        </span>
-        <span class="mext" aria-hidden="true">↗</span>
-      </a>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <!-- No funder band and no project mark here (removed 2026-08-11). The
-         mandatory funder co-brand zone lives in the hero instead; see
-         _src/pages/<lang>/home.html and the .hero .apoio-row block in
-         styles.css. Do not delete it from there without putting it somewhere
-         else: BRAND.md makes the zone mandatory on every outward artifact. -->
     <div class="ft">
       <span class="meta">Cultural Connections 2026 · Supported by the Embassy and Consulate-General of the Kingdom of the Netherlands</span>
       <nav class="ft-links" aria-label="Footer links"><a href="/en/sobre/">About</a><a href="/en/contato/">Contact</a><a href="/en/privacidade/">Privacy</a></nav>
     </div>
-    <p class="updated">Last updated: <time datetime="2026-09-26">September 2026</time>
+    <p class="ft-contact"><a href="mailto:contato@ponte-em-cena.com.br">contato@ponte-em-cena.com.br</a> · <a href="https://www.instagram.com/ponteemcena/" target="_blank" rel="noopener">@ponteemcena</a></p>
+    <p class="updated">Last updated: <time datetime="2026-12-15">December 2026</time>
       <span class="credit">· Site by Regen Studio</span></p>
   </div>
 </footer>

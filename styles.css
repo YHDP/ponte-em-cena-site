@@ -69,29 +69,6 @@ a { color: var(--green-dark); }
   text-decoration: none; }
 .skip-link:focus { left: 0; }
 
-/* signature gradient rule — BR → bridge → NL */
-.grad { height: 5px; width: 100%;
-  background: linear-gradient(90deg,#007F33,#E0A500,#E85D04); }
-
-/* ── Site header ─────────────────────────────────────────────────── */
-/* The header mark is navigation chrome, deliberately small. The co-brand
-   hierarchy is settled in the home hero, where the project mark sits above the
-   funder marks and visibly leads them. */
-/* Sticky. The pages are long now — /metodologia/ runs several thousand pixels
-   — so the nav travels along. No scroll-shadow script: the background is fully
-   opaque and the 1px rule is enough separation, which keeps this CSS-only.
-   Anything with an id that can be jumped to needs scroll-margin-top below, or
-   the jump lands underneath this bar. */
-.site-head { background: var(--paper); border-bottom: 1px solid var(--rule);
-  position: sticky; top: 0; z-index: 50; }
-:target, .vocab .term, .m-panel, .fundamento h3 { scroll-margin-top: 84px; }
-.site-head__in { display: flex; align-items: center; justify-content: space-between;
-  gap: 16px; padding-block: 14px; flex-wrap: wrap; }
-.site-head__brand { display: inline-flex; align-items: center; gap: 11px;
-  text-decoration: none; color: var(--ink); }
-.site-head__brand img { height: 34px; width: auto; display: block; }
-.site-head__brand span { font-family: var(--font-wordmark); font-weight: 700;
-  font-size: 1.02rem; letter-spacing: -0.01em; }
 .site-nav { display: flex; align-items: center; gap: clamp(10px, 2vw, 22px); }
 .nav__links { list-style: none; display: flex; flex-wrap: wrap;
   align-items: center; gap: clamp(10px, 2vw, 22px); }
@@ -143,25 +120,6 @@ a { color: var(--green-dark); }
 .langbar button:hover, .langbar button:focus-visible { color: #fff;
   background: rgba(255,255,255,0.12); outline: none; }
 .lang-switcher__sep { color: var(--rule); }
-
-/* ── Hero (home) ─────────────────────────────────────────────────── */
-.hero { padding: clamp(48px, 9vw, 104px) 0 clamp(40px, 7vw, 84px); }
-/* The hero mark is the project side of the co-brand comparison. The full
-   ink-to-ink derivation lives with .hero .apoio-row further down, which is
-   where the funder marks are sized. */
-.hero .logo { height: clamp(112px, 14vw, 136px); width: auto; display: block;
-  margin-bottom: clamp(26px, 4vw, 44px); }
-.kicker { font-family: var(--font-wordmark); font-weight: 700;
-  font-size: clamp(0.66rem, 1.4vw, 0.8rem);
-  letter-spacing: clamp(0.06em, 1.1vw, 0.16em);
-  text-transform: uppercase; color: var(--orange-dark); }
-.hero h1 { font-family: var(--font-wordmark); font-weight: 700;
-  font-size: clamp(2.6rem, 8vw, 5.2rem); line-height: 1.02;
-  letter-spacing: -0.03em; color: var(--ink);
-  margin: clamp(14px, 2vw, 22px) 0 clamp(16px, 2.4vw, 26px); }
-.hero .lede { font-family: var(--font-body); font-size: clamp(1.1rem, 2.4vw, 1.6rem);
-  line-height: 1.45; color: var(--ink-soft); max-width: 30ch; }
-.hero .lede strong { color: var(--green-dark); font-weight: 600; }
 
 /* ── Page header (inner pages) ───────────────────────────────────── */
 .page-head { padding: clamp(40px, 6.5vw, 76px) 0 clamp(24px, 4vw, 40px);
@@ -576,42 +534,6 @@ figure.diagram figcaption b { color: var(--ink-soft); font-weight: 600; }
 .maker-pill .mext { margin-left: auto; flex: none;
   font-family: var(--font-wordmark); font-size: 0.95rem; color: var(--ink-muted); }
 
-/* ── Funder co-brand zone — in the hero, under the lede ──────────────
-   Moved back out of the footer on request (2026-08-11). The zone itself is
-   NOT optional: BRAND.md § funder co-brand makes it mandatory on every
-   outward artifact, so it lives here rather than nowhere.
-
-   Geometry rule — "funder marks never larger than the project mark" — checked
-   ink-to-ink, because each file carries its own clear space inside the box:
-     ponte-logo-color.svg  viewBox 200x84, ink 163x53  -> ink w = 0.815 x box w
-                                                          ink h = 0.631 x box h
-     nl-200anos-pt.webp    canvas 450x281, ink 406x222 -> ink w = 0.902 x box w
-                                                          ink h = 0.790 x box h
-   The funder floor is 120px of VISIBLE mark, so its box floor is 134px
-   (0.9022 x 134 = 120.9), giving ink 120.9 x 66.2. The hero mark at box height
-   112 gives ink 217.3 x 70.7, leading on both axes. Across the scaling band
-   the project ink height (0.631 x 14vw = 8.83vw) stays above the funder ink
-   height (0.493 x 15vw = 7.40vw). Verified in-browser at 500/700/900/1100/
-   1280/1920. Re-derive if either clamp moves. */
-/* The selection claim and the funder marks are ONE block: what we won and who
-   funded it belong to the same statement, and splitting them was the note that
-   prompted this. The rule above the block separates it from the lede. */
-.hero .apoio-block { margin-top: clamp(30px, 4.5vw, 44px);
-  padding-top: clamp(20px, 3vw, 28px);
-  border-top: 1px solid var(--rule); }
-.hero .apoio-claim { font-size: clamp(0.96rem, 1.6vw, 1.06rem); line-height: 1.55;
-  color: var(--ink-soft); max-width: 52ch;
-  margin: clamp(10px, 1.6vw, 14px) 0 clamp(18px, 2.6vw, 26px); }
-.hero .apoio-claim strong { color: var(--ink); font-weight: 600; }
-.hero .apoio-row { display: flex; align-items: center; flex-wrap: wrap;
-  gap: clamp(16px, 3vw, 28px); }
-.hero .apoio-row .lbl { font-family: var(--font-wordmark); font-weight: 700;
-  font-size: clamp(0.6rem, 1.1vw, 0.66rem); letter-spacing: 0.18em;
-  text-transform: uppercase; color: var(--ink-soft); }
-.hero .apoio-row img { display: block; height: auto; }
-.hero .apoio-row .fnd-200  { width: clamp(134px, 15vw, 160px); }
-.hero .apoio-row .fnd-rijk { width: clamp(134px, 15vw, 160px); }
-
 /* ── Selection badge ─────────────────────────────────────────────── */
 .selo { display: inline-flex; align-items: center; gap: 10px;
   margin-bottom: clamp(16px, 2.4vw, 22px);
@@ -654,3 +576,201 @@ footer .credit { color: rgba(255,255,255,0.5); }
 
 /* Water-forum call on the home announcement (26-09-2026): a quieter line under the two main CTAs. */
 .announce .forum { margin-top: 28px; font-size: clamp(0.95rem, 1.8vw, 1.08rem); }
+
+/* ═══════════════════════════════════════════════════════════════════
+   The blog's look (approved English Ponte blog, 11 Dec 2026), as shared parts.
+   Markup lives in _src/parts/, copy in _src/strings/<lang>.json "home".
+   Chrome (.pc-strip, .pc-head) is on every page; the page parts (.pc-*) are
+   scoped under .pc so inner pages keep their own typography.
+   Colours and faces come from ponte-tokens.css; --gold-text-aa carries small
+   gold text (AA), the token --gold carries dashes and fills.
+   ═══════════════════════════════════════════════════════════════════ */
+.pc-wide { max-width: 1120px; margin: 0 auto; padding-inline: clamp(20px, 4vw, 40px); }
+.pc-col  { max-width: 760px;  margin: 0 auto; padding-inline: clamp(20px, 4vw, 40px); }
+
+/* Funder strip, top of every page: "Apoio:" and the two marks, nothing else.
+   BRAND.md: the project mark leads, funder marks never larger. Ink-to-ink
+   (ink w/h of the file inside its box): Ponte logo 0.815 x 0.631 of 200x84,
+   200 Anos 0.902 x 0.790 of 450x281. Funder floor is 120 px of visible mark,
+   so the boxes are 134 px wide (200 Anos ink 120.9 x 66.2; Rijksoverheid
+   134 x 38). The logo box is 112 px high (ink 217 x 70.7): it leads on both
+   axes at every viewport, so these sizes are fixed, not clamped. */
+.pc-strip { background: var(--white); border-bottom: 1px solid var(--rule); }
+.pc-strip__in { display: flex; align-items: center; gap: 12px 22px; padding-block: 8px; }
+.pc-strip__lbl { font-family: var(--font-wordmark); font-weight: 700; font-size: 0.66rem;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
+.pc-strip img { display: block; width: 134px; height: auto; }
+
+.pc-head { background: var(--paper); border-bottom: 1px solid var(--rule); }
+.pc-head__in { display: flex; align-items: center; justify-content: space-between;
+  gap: 14px 24px; padding-block: 16px; flex-wrap: wrap; }
+.pc-brand { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.pc-brand__logo { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); }
+.pc-brand__logo img { height: 112px; width: auto; display: block; }
+.pc-brand__logo span { font-family: var(--font-wordmark); font-weight: 700; font-size: 1.45rem;
+  letter-spacing: -0.02em; line-height: 1; }
+.pc-brand__credit { font-family: var(--font-wordmark); font-size: 0.74rem; color: var(--ink-muted-aa); }
+.pc-brand__credit a { color: var(--ink-soft); }
+.site-nav { flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .pc-brand__logo span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .nav__links a { padding-block: 8px; }
+}
+.ft-contact { margin-top: clamp(14px, 2vw, 18px); font-family: var(--font-wordmark); font-size: 0.78rem; color: rgba(255,255,255,0.75); }
+.ft-contact a { color: #fff; }
+
+/* Base typography of the blog parts, home only */
+.pc { display: flow-root; font-size: 1.06rem; line-height: 1.7; color: var(--ink-soft); background: var(--white); }
+.pc p { margin: 0 0 1.1em; }
+.pc h1, .pc h2, .pc h3 { font-family: var(--font-wordmark); color: var(--ink); letter-spacing: -0.01em; text-wrap: balance; }
+.pc h2 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); line-height: 1.15; margin: 8px 0 18px; }
+.pc h3 { font-size: 1.2rem; margin: 32px 0 10px; }
+.pc em { font-style: italic; }
+.pc-bleed { width: 100%; }
+
+.pc-k { display: flex; align-items: center; gap: 10px; margin: 56px 0 10px; font-family: var(--font-wordmark);
+  font-weight: 700; font-size: 0.72rem; line-height: 1.2; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-text-aa); }
+.pc-k::before { content: ""; flex: 0 0 22px; height: 3px; background: var(--gold); }
+.pc-truss { display: block; width: 100%; height: auto; margin: 8px 0 40px; }
+
+/* Invitation hero (approved lander, direction A, collage picture) */
+.pc-hero { position: relative; min-height: clamp(520px, 74vh, 780px); display: flex; align-items: center;
+  padding: 0; color: #fff; background: var(--ink); overflow: hidden; }
+.pc-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%; }
+.pc-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26,26,26,.94) 0%, rgba(26,26,26,.8) 40%, rgba(26,26,26,.15) 90%); }
+.pc .pc-hero .pc-wide { position: relative; z-index: 2; width: 100%; padding-block: clamp(48px, 8vw, 100px); }
+.pc-hero__txt { max-width: 38rem; }
+.pc-hero .pc-k { margin-top: 0; color: var(--gold-mid); }
+.pc-hero .pc-k::before { background: var(--gold-mid); }
+.pc .pc-hero h1 { color: #fff; font-size: clamp(2.4rem, 6.2vw, 4.4rem); line-height: 1.03; letter-spacing: -0.03em; margin: 14px 0 20px; }
+.pc .pc-hero p { color: rgba(255,255,255,.92); font-size: 1.12rem; }
+.pc-facts { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 22px 0 28px; padding: 0; list-style: none;
+  font-family: var(--font-wordmark); font-weight: 500; font-size: 0.84rem; line-height: 1.3; letter-spacing: 0.06em; text-transform: uppercase; color: var(--yellow-mid); }
+.pc .pc-hero .pc-hero__cred { position: absolute; z-index: 3; right: clamp(14px, 3vw, 32px); bottom: 12px; max-width: 60%; margin: 0;
+  text-align: right; font-size: 0.74rem; line-height: 1.4; color: rgba(255,255,255,.85); }
+.pc-btn { display: inline-block; margin: 0 8px 10px 0; padding: 14px 26px; border-radius: 999px; font-family: var(--font-wordmark);
+  font-weight: 700; font-size: 0.95rem; line-height: 1; letter-spacing: 0.03em; text-decoration: none; }
+.pc-btn--yel { background: var(--yellow); color: var(--ink) !important; }
+.pc-btn--ghost { border: 2px solid rgba(255,255,255,.85); color: #fff !important; padding: 12px 24px; }
+.pc-btn:hover, .pc-btn:focus-visible { box-shadow: 0 6px 20px rgba(0,0,0,.25); outline: none; }
+@media (max-width: 860px) {
+  .pc-hero { min-height: 600px; align-items: flex-end; }
+  .pc-hero::after { background: linear-gradient(0deg, rgba(26,26,26,.95) 0%, rgba(26,26,26,.85) 55%, rgba(26,26,26,.25) 100%); }
+  .pc .pc-hero .pc-hero__cred { max-width: 90%; bottom: 10px; }
+  .pc .pc-hero .pc-wide { padding-bottom: 92px; }
+}
+
+/* 2026 so far */
+.pc .pc-tempo-sec { padding-top: 40px; padding-bottom: 0; }
+.pc-tempo-sec .pc-k { margin-top: 0; }
+.pc-tempo { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 3px solid var(--ink); margin: 18px 0 0; padding: 0; list-style: none; }
+.pc-tempo li { padding: 14px 16px 0 0; }
+.pc-tempo b { display: block; font-family: var(--font-wordmark); font-weight: 700; font-size: 0.78rem; line-height: 1.3; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-text-aa); margin-bottom: 6px; }
+.pc-tempo span { display: block; font-size: 0.95rem; line-height: 1.45; }
+@media (max-width: 860px) { .pc-tempo { grid-template-columns: 1fr; border-top: 0; } .pc-tempo li { border-top: 3px solid var(--ink); padding-bottom: 8px; } }
+
+/* The film beside its text */
+.pc .pc-film { background: var(--paper); border-block: 1px solid var(--rule); padding: 48px 0; margin: 48px 0; }
+.pc-film__in { max-width: 1040px; margin: 0 auto; padding-inline: clamp(20px, 4vw, 40px); display: grid; grid-template-columns: minmax(240px, 320px) 1fr; gap: 48px; align-items: center; }
+.pc-film__media { position: relative; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; background: var(--white); }
+.pc-film__media video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pc-film__text .pc-k, .pc-film__text h2 { margin-top: 0; }
+.pc-film__cap { font-size: 0.85rem; line-height: 1.55; color: var(--ink-muted-aa); margin: 14px 0 0; }
+@media (max-width: 700px) { .pc-film__in { grid-template-columns: 1fr; gap: 20px; } .pc-film__media { max-width: 320px; } }
+
+/* The method as the bridge: green Brazil rail, orange Netherlands rail, gold steps */
+.pc-bridge__hint { margin: 28px 0 0; font-family: var(--font-wordmark); font-weight: 500; font-size: 0.85rem; line-height: 1.4; color: var(--ink-muted-aa); }
+.pc-bridge { width: 100%; table-layout: fixed; border-collapse: collapse; margin: 24px 0 8px; font-size: 0.95rem; line-height: 1.55; }
+.pc-bridge thead th { width: 50%; text-align: left; vertical-align: bottom; padding: 14px 16px; color: #fff; font-family: var(--font-wordmark); font-weight: 700; font-size: 0.72rem; line-height: 1.3; letter-spacing: 0.14em; text-transform: uppercase; }
+.pc-bridge thead th span { display: block; margin-top: 4px; font-size: 1.1rem; letter-spacing: 0; text-transform: none; }
+.pc-bridge thead th.pc-br { background: var(--green); }
+.pc-bridge thead th.pc-nl { background: var(--orange-dark); }
+.pc-bridge .pc-step td { padding: 26px 0 10px; text-align: center; background: linear-gradient(var(--gold), var(--gold)) center 60% / 100% 2px no-repeat; }
+.pc-bridge .pc-step td > span { display: inline-flex; align-items: center; gap: 10px; padding: 0 14px; background: var(--white); font-family: var(--font-wordmark); font-weight: 700; font-size: 0.95rem; line-height: 1.3; color: var(--ink); }
+.pc-bridge .pc-step b { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--gold); color: var(--ink); }
+.pc-bridge tbody td { vertical-align: top; padding: 6px 16px 20px; border-bottom: 1px solid var(--rule); }
+.pc-bridge tbody td p { margin: 2px 0 14px; font-size: 0.92rem; line-height: 1.5; }
+.pc-bridge tbody td p:last-child { margin-bottom: 0; }
+.pc-ex { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; margin: 0; padding: 2px 0; border: 0; cursor: pointer;
+  font-family: var(--font-wordmark); font-weight: 700; font-size: 1.05rem; line-height: 1.4; color: var(--ink); text-align: left;
+  background: linear-gradient(var(--pc-line), var(--pc-line)) 0 100% / calc(100% - 28px) 2px no-repeat; --pc-line: var(--green); }
+.pc-nl .pc-ex { --pc-line: var(--orange); }
+.pc-ex::after { content: "+"; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 20px; height: 20px; border-radius: 50%; font-family: var(--font-wordmark); font-weight: 700; font-size: 0.9rem; line-height: 1; color: #fff; }
+.pc-br .pc-ex::after { background: var(--green); }
+.pc-nl .pc-ex::after { background: var(--orange-dark); }
+.pc-ex:hover, .pc-ex:focus-visible { color: var(--green-dark); }
+.pc-nl .pc-ex:hover, .pc-nl .pc-ex:focus-visible { color: var(--orange-dark); }
+.pc-ex:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 560px) {
+  .pc-bridge, .pc-bridge tbody, .pc-bridge tr, .pc-bridge td { display: block; width: auto; }
+  .pc-bridge thead { display: none; }
+  .pc-bridge tbody td { padding: 4px 2px 14px; border-bottom: 0; }
+  .pc-bridge tbody td.pc-nl { border-bottom: 1px solid var(--rule); padding-bottom: 18px; }
+  .pc-bridge tbody td[data-side]::before { content: attr(data-side); display: block; margin: 0 0 2px; font-family: var(--font-wordmark); font-weight: 700; font-size: 0.66rem; line-height: 1.3; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green-dark); }
+  .pc-bridge tbody td.pc-nl[data-side]::before { color: var(--orange-dark); }
+  .pc-bridge .pc-step td { padding: 22px 0 10px; }
+  .pc-bridge .pc-step td > span { padding: 0 10px; max-width: 88%; text-align: left; }
+  .pc-ex { white-space: normal; }
+}
+.pc-pop { width: min(560px, 92vw); max-height: 84vh; overflow: auto; margin: auto; padding: 28px 30px 24px; border: 0; border-top: 5px solid var(--green); border-radius: 10px; background: var(--white);
+  box-shadow: 0 18px 50px rgba(0,0,0,.25); font-family: var(--font-body); color: var(--ink-soft); font-size: 1rem; line-height: 1.6; }
+.pc-pop--nl { border-top-color: var(--orange); }
+.pc-pop::backdrop { background: rgba(26,26,26,.45); }
+.pc-pop h3 { margin: 0 0 10px; font-family: var(--font-wordmark); font-weight: 700; font-size: 1.3rem; line-height: 1.25; color: var(--ink); }
+.pc-pop p { margin: 0 0 12px; } .pc-pop p:last-child { margin-bottom: 0; }
+.pc-pop a { color: var(--green-dark); }
+.pc-pop__k { margin: 0 0 6px; font-family: var(--font-wordmark); font-weight: 700; font-size: 0.7rem; line-height: 1.3; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green-dark); }
+.pc-pop--nl .pc-pop__k { color: var(--orange-dark); }
+.pc-pop__x { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; font-size: 1.5rem; line-height: 1; color: #4b5563; cursor: pointer; }
+.pc-pop__x:hover, .pc-pop__x:focus-visible { background: var(--paper); outline: 2px solid var(--gold); }
+.pc-cores { display: grid; grid-template-columns: repeat(7, 1fr); margin: 20px 0 28px; list-style: none; padding: 0; }
+.pc-cores li::before { content: ""; display: block; height: 56px; background: var(--c); border: 1px solid var(--rule); }
+.pc-cores li span { display: block; padding: 8px 4px 0; font-family: var(--font-wordmark); font-weight: 600; font-size: 0.78rem; line-height: 1.25; color: var(--ink); }
+@media (max-width: 560px) { .pc-cores { grid-template-columns: repeat(4, 1fr); row-gap: 14px; } }
+
+/* Full-width photo band with one sentence */
+.pc-band { position: relative; min-height: 380px; display: flex; align-items: center; margin: 56px 0; background: #333; overflow: hidden; }
+.pc-band > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pc-band::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(0,0,0,.74), rgba(0,0,0,.12)); }
+.pc .pc-band p { position: relative; z-index: 2; max-width: 760px; margin: 0 auto; padding: 40px clamp(20px, 4vw, 40px); width: 100%; color: #fff;
+  font-family: var(--font-wordmark); font-weight: 500; font-size: clamp(1.3rem, 2.6vw, 1.8rem); line-height: 1.25; }
+.pc-band small { display: block; margin-top: 14px; font-family: var(--font-body); font-size: 0.75rem; line-height: 1.4; color: rgba(255,255,255,.85); }
+
+/* Why water: the split band, Brazil green and Netherlands orange */
+.pc-split { display: grid; grid-template-columns: 1fr 1fr; margin: 32px 0 40px; color: #fff; }
+.pc-split > div { padding: 32px clamp(20px, 4vw, 40px); }
+.pc-split > div:first-child { background: var(--green); } .pc-split > div:last-child { background: var(--orange-dark); }
+.pc-split__k { margin: 0 0 6px; font-family: var(--font-wordmark); font-weight: 700; font-size: 0.72rem; line-height: 1.3; letter-spacing: 0.14em; text-transform: uppercase; }
+.pc .pc-split h3 { color: #fff; margin: 0 0 8px; font-size: 1.35rem; }
+.pc .pc-split p { margin: 0; font-size: 1rem; }
+.pc-split a { color: #fff; }
+@media (max-width: 700px) { .pc-split { grid-template-columns: 1fr; } }
+
+/* The two shores joined by the bridge of the logo */
+.pc-shores { margin: -20px 0 40px; padding: 0; --w: clamp(110px, 30vw, 240px); }
+.pc-shores__row { display: flex; justify-content: center; align-items: flex-end; }
+.pc-shores__tri { flex: 0 0 var(--w); width: var(--w); height: calc(var(--w) * .86); display: block; }
+.pc-shores__tri img { display: block; width: 100%; height: 100%; object-fit: cover; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.pc-shores__tri--br { filter: drop-shadow(2px 0 0 var(--gold)) drop-shadow(-2px 0 0 var(--gold)) drop-shadow(0 -2px 0 var(--gold)) drop-shadow(0 2px 0 var(--gold)) drop-shadow(3px 0 0 var(--green)) drop-shadow(-3px 0 0 var(--green)) drop-shadow(0 -3px 0 var(--green)) drop-shadow(0 3px 0 var(--green)); }
+.pc-shores__tri--nl { filter: drop-shadow(2px 0 0 var(--orange)) drop-shadow(-2px 0 0 var(--orange)) drop-shadow(0 -2px 0 var(--orange)) drop-shadow(0 2px 0 var(--orange)) drop-shadow(3px 0 0 var(--orange-dark)) drop-shadow(-3px 0 0 var(--orange-dark)) drop-shadow(0 -3px 0 var(--orange-dark)) drop-shadow(0 3px 0 var(--orange-dark)); }
+.pc-shores__bridge { position: relative; z-index: 1; flex: 0 0 calc(var(--w) * .89); width: calc(var(--w) * .89); height: calc(var(--w) * .52); margin-inline: calc(var(--w) * -.27); max-width: none; }
+.pc-shores figcaption { display: flex; justify-content: space-between; gap: 24px; margin-top: 12px; font-size: 0.7rem; line-height: 1.45; color: var(--ink-muted-aa); }
+.pc-shores figcaption a { color: var(--ink-muted-aa); }
+.pc-shores figcaption span:last-child { text-align: right; }
+@media (max-width: 560px) { .pc-shores figcaption { flex-direction: column; gap: 6px; } .pc-shores figcaption span:last-child { text-align: left; } }
+
+/* The closing call: green band with the yellow button */
+.pc .pc-call { background: var(--green); color: #fff; margin: 56px 0; padding: 52px 0; text-align: center; }
+.pc-call__in { max-width: 640px; margin: 0 auto; padding-inline: clamp(20px, 4vw, 40px); }
+.pc .pc-call h2 { color: #fff; margin: 0 0 12px; }
+.pc .pc-call p { color: #fff; }
+.pc-call a:not(.pc-btn) { color: #fff; }
+.pc .pc-call .pc-call__forum { margin: 26px 0 0; font-size: 0.95rem; }
+.pc-call small { display: block; margin-top: 18px; font-size: 0.85rem; color: rgba(255,255,255,.9); }
+
+/* Instagram: static block, handle and button (the live gallery is not used) */
+.pc-ig { display: flex; gap: 28px; flex-wrap: wrap; align-items: center; justify-content: center; border-block: 1px solid var(--rule); padding: 28px 0; margin: 16px 0 56px; }
+.pc-ig__icon { width: 96px; height: 96px; border-radius: 50%; border: 1px solid #DBDBDB; display: block; }
+.pc-ig__side { flex: 1 1 240px; min-width: 220px; max-width: 420px; }
+.pc .pc-ig__handle { margin: 0 0 12px; font-family: var(--font-wordmark); font-weight: 700; font-size: 1.9rem; line-height: 1.1; color: var(--ink); }
+.pc-ig a.pc-ig__btn { display: inline-block; background: var(--orange-dark); color: #fff; font-family: var(--font-wordmark); font-weight: 700; font-size: 1rem; line-height: 1; padding: 14px 26px; border-radius: 999px; text-decoration: none; }

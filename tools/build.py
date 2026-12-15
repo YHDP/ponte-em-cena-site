@@ -215,7 +215,7 @@ def build_jsonld(cfg: dict, strings: dict, lang: str, slug: str, page_meta: dict
             "about": {"@id": org_id},
             "dateModified": page_meta["updated_iso"],
             "speakable": {"@type": "SpeakableSpecification",
-                          "cssSelector": [".hero .lede", ".page-head .lede"]},
+                          "cssSelector": [".pc-hero .lede", ".page-head .lede"]},
         },
     ]
 
@@ -268,6 +268,48 @@ def preserve_ig(rendered: str, existing: Path) -> str:
     if "assets/instagram/sample-" in body:
         return rendered
     return rendered[:cur.start()] + body + rendered[cur.end():]
+
+
+PART_RE = re.compile(r"\{\{PART:([a-z0-9_-]+)(?:\|([A-Za-z0-9_.-]+))?\}\}")
+TEXT_RE = re.compile(r"\{\{T:(@?[A-Za-z0-9_.-]+)\}\}")
+
+
+def expand_parts(text: str, lang: str, strings: dict, depth: int = 0) -> str:
+    """Resolve {{PART:name}} and {{PART:name|prefix}} includes, then {{T:key}} copy.
+
+    The blog's parts (kicker, truss, film, method table, bands, water split,
+    shores, call band, Instagram block) and the page chrome (funder strip,
+    header, footer) live once in _src/parts/ and are shared by every page.
+    A part may have a per-language copy in _src/parts/<lang>/; otherwise the
+    shared one is used. {{T:a.b.c}} reads strings[lang]["a"]["b"]["c"] (raw
+    HTML, the copy files are ours). Inside a part invoked with a prefix,
+    {{T:@.x}} reads <prefix>.x, so one band template serves both photo bands.
+    """
+    if depth > 4:
+        raise SystemExit("parts nested too deep")
+
+    def part(m):
+        name, prefix = m.group(1), m.group(2)
+        for cand in (SRC / "parts" / lang / f"{name}.html", SRC / "parts" / f"{name}.html"):
+            if cand.exists():
+                body = cand.read_text(encoding="utf-8").strip()
+                if prefix:
+                    body = body.replace("{{T:@", "{{T:" + prefix)
+                return expand_parts(body, lang, strings, depth + 1)
+        raise SystemExit(f"missing part: {name}.html")
+
+    def copy(m):
+        node = strings
+        for key in m.group(1).split("."):
+            if not isinstance(node, dict) or key not in node:
+                raise SystemExit(f"missing copy key {m.group(1)} in strings/{lang}.json")
+            node = node[key]
+        if not isinstance(node, str):
+            raise SystemExit(f"copy key {m.group(1)} in strings/{lang}.json is not text")
+        return node
+
+    text = PART_RE.sub(part, text)
+    return TEXT_RE.sub(copy, text)
 
 
 def fragment_for(lang: str, slug: str) -> Path:
@@ -358,13 +400,13 @@ def render_page(cfg: dict, shell: str, strings: dict, lang: str, page: dict,
 
     # Content goes in FIRST so that fragments may use {{P}} for asset paths and
     # still get depth-correct hrefs from the substitution pass below.
-    html = shell.replace("{{CONTENT}}", content)
+    html = expand_parts(shell.replace("{{CONTENT}}", content), lang, strings)
     for needle, val in repl.items():
         if needle == "{{CONTENT}}":
             continue
         html = html.replace(needle, val)
 
-    leftover = sorted(set(re.findall(r"\{\{[A-Z_]+\}\}", html)))
+    leftover = sorted(set(re.findall(r"\{\{[A-Z_]+\}\}|\{\{(?:PART|T):[^}]*\}\}", html)))
     if leftover:
         raise SystemExit(f"unfilled placeholders in {lang}/{slug or 'home'}: {', '.join(leftover)}")
 

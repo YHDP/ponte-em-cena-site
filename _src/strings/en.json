@@ -5,14 +5,15 @@
     "navLabel": "Main navigation",
     "apoio": "Supported by",
     "apoioLabel": "Institutional support",
-    "alt200": "200 Years of Friendship Brazil — Netherlands",
+    "alt200": "200 Years of Friendship Brazil and the Netherlands",
     "altRijk": "Kingdom of the Netherlands",
     "footerMeta": "Cultural Connections 2026 · Supported by the Embassy and Consulate-General of the Kingdom of the Netherlands",
     "footerNav": "Footer links",
     "updated": "Last updated:",
-    "ogImageAlt": "Ponte em Cena — Cultural Connections 2026 — truss bridge running green (Brazil) to gold (the meeting point) to orange (Netherlands)",
+    "ogImageAlt": "Ponte em Cena, Cultural Connections 2026: a truss bridge running green (Brazil) to gold (the meeting point) to orange (Netherlands)",
     "glossaryName": "Method vocabulary — Ponte em Cena",
-    "credit": "Site by Regen Studio"
+    "credit": "Site by Regen Studio",
+    "creditLabel": "Made by"
   },
   "nav": {
     "metodologia": "Methodology",
@@ -40,8 +41,8 @@
   ],
   "pages": {
     "": {
-      "title": "Ponte em Cena — cultural exchange Brazil ⇄ Netherlands",
-      "ogTitle": "Ponte em Cena — cultural exchange Brazil ⇄ Netherlands",
+      "title": "Ponte em Cena: cultural exchange Brazil ⇄ Netherlands",
+      "ogTitle": "Ponte em Cena: cultural exchange Brazil ⇄ Netherlands",
       "description": "Ponte em Cena is a cultural exchange methodology between Brazil and the Netherlands, crossing Augusto Boal's Theatre of the Oppressed with Dutch design methods. A series of workshops through 2026.",
       "ogDescription": "A cultural exchange methodology between Brazil and the Netherlands. Theatre of the Oppressed meeting Dutch design."
     },
@@ -144,6 +145,170 @@
     "linha-de-captura": {
       "name": "Capture line",
       "description": "The sentence recording each Forum Theatre intervention: tried [action] by appealing to [value, actor or lever]. Then you ask which lever nobody reached for."
+    }
+  },
+  "home": {
+    "close": "Close",
+    "photocred": "Workshop 01 at Ampliar, São Paulo, 24 Oct 2026. Photo: Ponte em Cena.",
+    "hero": {
+      "kicker": "Ponte em Cena · Cultural Connections 2026",
+      "title": "Bring a workshop to your group",
+      "text": "A cultural bridge between Brazil and the Netherlands, built from both sides at once. Body first, then language: in 2.5 hours the group reads a news story, plays it and records what it saw, and leaves with material to use.",
+      "f1": "12 to 24 people",
+      "f2": "2h30",
+      "f3": "In Portuguese",
+      "f4": "Free to take part",
+      "subject": "I%20want%20to%20bring%20the%20workshop%20to%20my%20group",
+      "how": "How it works",
+      "alt": "A participant leaning over kraft paper, sticking a post-it among coloured cut-outs."
+    },
+    "tempo": {
+      "title": "2026 so far",
+      "d1": "7 May 2026",
+      "s1": "Proposal approved in the Cultural Connections 2026 call.",
+      "d2": "31 Aug 2026",
+      "s2": "First edition of Workshop 01, Diagnose.",
+      "d3": "24 Oct 2026",
+      "s3": "Second edition of Workshop 01, at Ampliar.",
+      "d4": "27 Nov 2026",
+      "s4": "First Instagram post, on @ponteemcena.",
+      "d5": "Soon",
+      "s5": "New workshops and the method published openly, step by step."
+    },
+    "intro": "<p><strong>What do Brazilian theatre and Dutch design have in common?</strong></p>\n<p>While exchanging ideas, (in)PULSO and Regen Studio realised they had been chasing the same goal with two very different methods. (in)PULSO, from São Paulo, teaches Teatro do Oprimido, a form of theatre that has been used to write municipal law. Regen Studio practises participatory design in Dutch cities. The two methods deserved a bridge: one method, half Brazilian and half Dutch.</p>\n<p>And the best part? The Embassy of the Kingdom of the Netherlands in Brasília and the Consulate-General in São Paulo liked it too, and selected Ponte em Cena in <a href=\"https://www.netherlandsandyou.nl/web/brasil/sobre-nos/cultura\" target=\"_blank\" rel=\"noopener\">Cultural Connections 2026</a>, part of the programme for 200 years of friendship between Brazil and the Netherlands.</p>",
+    "film": {
+      "lang": "en",
+      "kicker": "The film",
+      "title": "Between the two, the water",
+      "text": "A one-minute film about the first workshops in São Paulo: the theatre exercises, the Dutch design methods, the scenes and the words the participants chose. It ends where the project goes next, with new workshops and a method that will be published openly, step by step.",
+      "aria": "Closing frame of the film: the Ponte em Cena bridge under the line 'Supported by the Consulate-General of the Kingdom of the Netherlands in São Paulo, for 200 years of Brazil–Netherlands friendship', with 'Made by (in)PULSO and Regen Studio' in the water.",
+      "fallback": "Your browser cannot play this video.",
+      "download": "Download the film (MP4, 5.8 MB)",
+      "cap": "English text on screen, no spoken words. Music: \"Bossa Antigua\" by Kevin MacLeod (<a href=\"https://incompetech.com/\" target=\"_blank\" rel=\"noopener\">incompetech.com</a>), <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>, excerpt edited. Photo of the Waal in the film: <a href=\"https://commons.wikimedia.org/wiki/User:Klankbeeld\" target=\"_blank\" rel=\"noopener\">Klankbeeld</a>, Wikimedia Commons, CC BY 4.0."
+    },
+    "method": {
+      "kicker": "The method",
+      "title": "What Ponte em Cena is",
+      "text": "<p>The name means <em>bridge in scene</em> in Portuguese. Its Brazilian half is the Teatro do Oprimido (Theatre of the Oppressed) of Augusto Boal, who began at the Teatro de Arena in São Paulo and shaped the method in exile from 1971. At its core sits the <em>spect-actor</em>: someone from the audience who steps onto the stage to change what happens next. In the 1990s Boal, then a city councillor in Rio de Janeiro, used scenes played by communities to draft real city law.</p>\n<p>Its Dutch half is participatory design. These methods come from <a href=\"https://www.tudelft.nl/\" target=\"_blank\" rel=\"noopener\">TU Delft</a>, <a href=\"https://www.tue.nl/\" target=\"_blank\" rel=\"noopener\">TU Eindhoven</a> and organisational consulting, and Dutch companies and governments use them to work out problems with the people who live them. Regen Studio has worked with them for years, for example with energy communities.</p>",
+      "hint": "Each step pairs one exercise from each side. Click an exercise to read how it works.",
+      "br": "From Brazil",
+      "nl": "From the Netherlands",
+      "nlsub": "Participatory design",
+      "step1": "Diagnose: what is going on?",
+      "step2": "Generate: what else could happen?",
+      "step3": "Decide: what do we propose?",
+      "jornal": {
+        "row": "A news story becomes a scene, played with the body.",
+        "id": "jornal",
+        "side": "br",
+        "k": "From Brazil &middot; step 1",
+        "h": "Teatro-Jornal (Newspaper Theatre)",
+        "body": "<p>Boal developed it at the Teatro de Arena around 1970, when the military regime controlled the press. A group takes a news article, reads it aloud and plays it as a scene. Once the story is in bodies, the group sees what the article chose to tell and what it left out.</p><p>In the first workshops the news was about water, from Brazil and from the Netherlands.</p>"
+      },
+      "context": {
+        "name": "Context mapping",
+        "row": "Each person maps their own relation to the topic.",
+        "id": "context",
+        "side": "nl",
+        "k": "From the Netherlands &middot; step 1",
+        "h": "Context mapping",
+        "body": "<p>In an interview people say what sits on the surface, while what they know, feel and dream lies underneath. So participants first make something, a collage around one question, and talk about it afterwards.</p><p>Developed at <a href=\"https://www.tudelft.nl/\" target=\"_blank\" rel=\"noopener\">TU Delft</a> by Froukje Sleeswijk Visser and Pieter Jan Stappers, with Liz Sanders. The founding paper appeared in <a href=\"https://doi.org/10.1080/15710880500135987\" target=\"_blank\" rel=\"noopener\"><em>CoDesign</em></a> in 2005.</p>"
+      },
+      "cores": {
+        "name": "Pensamento em Cores",
+        "row": "The group names which way of changing is at work, and which is missing.",
+        "id": "cores",
+        "side": "nl",
+        "k": "From the Netherlands &middot; step 1",
+        "h": "Pensamento em Cores (colour thinking)",
+        "body": "<p>Each colour is one way change happens. The group reads which colour drives a scene and which never appears. The missing colour usually says the most.</p><ul class=\"pc-cores\" aria-label=\"The seven colours of change\"><li style=\"--c:#8B5CA8\"><span>Power</span></li><li style=\"--c:#2F80B8\"><span>Planning</span></li><li style=\"--c:#EBC700\"><span>Negotiation</span></li><li style=\"--c:#E2741C\"><span>Development</span></li><li style=\"--c:#C8423A\"><span>Reward</span></li><li style=\"--c:#2E8B4E\"><span>Learning</span></li><li style=\"--c:#FFFFFF\"><span>Transformation</span></li></ul><p>Called <em>kleurendenken</em> in Dutch, it starts from the five colours of change that Léon de Caluwé and Hans Vermaak described in <em>Leren Veranderen</em> (1999). Ponte em Cena works with an extended set of seven.</p>"
+      },
+      "forum": {
+        "row": "Anyone watching can step in and change the scene.",
+        "id": "forum",
+        "side": "br",
+        "k": "From Brazil &middot; step 2",
+        "h": "Teatro-Fórum (Forum Theatre)",
+        "body": "<p>A short scene shows a problem that ends badly. Then it is played again, and anyone in the audience can stop it, take the place of a character and try another way out. Each attempt shows which levers people reach for, and which they never touch.</p>"
+      },
+      "frame": {
+        "name": "Frame creation",
+        "row": "When a problem will not move, change the question instead of the answer.",
+        "id": "frame",
+        "side": "nl",
+        "k": "From the Netherlands &middot; step 2",
+        "h": "Frame creation",
+        "body": "<p>When a problem resists every solution, the group stops polishing answers and looks for a new way to frame the problem. In Ponte em Cena it is the partner of Forum Theatre: the interventions on stage show which frame the group is stuck in.</p><p>Kees Dorst's method from <a href=\"https://www.tue.nl/\" target=\"_blank\" rel=\"noopener\">TU Eindhoven</a>, published as <a href=\"https://doi.org/10.7551/mitpress/10096.001.0001\" target=\"_blank\" rel=\"noopener\"><em>Frame Innovation</em></a> (MIT Press, 2015).</p>"
+      },
+      "legislativo": {
+        "row": "The scenes become a concrete proposal, for use outside the room.",
+        "id": "legislativo",
+        "side": "br",
+        "k": "From Brazil &middot; step 3",
+        "h": "Teatro Legislativo (Legislative Theatre)",
+        "body": "<p>Here the scenes lead to a proposal. Boal took this step himself in Rio de Janeiro in the 1990s: as a city councillor (<em>vereador</em>) he used scenes played by communities to draft real city law.</p>"
+      },
+      "codesign": {
+        "name": "Co-design",
+        "row": "The proposal is shaped with the participants of the earlier steps.",
+        "id": "codesign",
+        "side": "nl",
+        "k": "From the Netherlands &middot; step 3",
+        "h": "Co-design",
+        "body": "<p>For the last step neither side brings a ready-made exercise. The proposal is shaped together with the participants who made the scenes, so it stays close to what the scenes showed.</p>"
+      }
+    },
+    "band1": {
+      "img": "o1b-142",
+      "pos": "45% 50%",
+      "alt": "A hand drawing a face in pen on kraft paper; a blurred person in the foreground.",
+      "text": "First the group plays the news. Then it puts on paper what the scene showed."
+    },
+    "band2": {
+      "img": "o1b-146",
+      "pos": "60% 55%",
+      "alt": "A hand writing on a pink post-it on kraft paper, next to a pasted photo, on the floor of the room.",
+      "text": "Every word in the mosaic came from one person's own relation to water."
+    },
+    "water": {
+      "kicker": "The theme",
+      "title": "Why water",
+      "text": "Water is a theme of the 200 years of friendship programme, and the two countries know it from opposite sides.",
+      "br": {
+        "k": "Brazil",
+        "h": "Too little, or all at once",
+        "text": "On the Amazon, the Rio Negro at Manaus dropped in October 2024 to <a href=\"https://portalamazonia.com/meio-ambiente/seca-historica-rio-negro-manaus/\" target=\"_blank\" rel=\"noopener\">its lowest level in 122 years</a>. In October 2026 the news turned to rivers in the south of Brazil that flooded the same towns again."
+      },
+      "nl": {
+        "k": "The Netherlands",
+        "h": "Water that needs room",
+        "text": "In August 2026 the Rhine at the Dutch border fell below <a href=\"https://nos.nl/artikel/2626232-record-uit-1947-gesneuveld-niet-eerder-zo-weinig-water-door-de-rijn\" target=\"_blank\" rel=\"noopener\">a low-water record that had stood since 1947</a>. At Nijmegen, <a href=\"https://www.ruimtevoorderivier.nl/\" target=\"_blank\" rel=\"noopener\">Room for the River</a> moved the dike along the Waal 350 metres inland, and about 50 homes made way to give the river space."
+      },
+      "alt_br": "A boat ramp in Tarumã, Manaus, during the 2023 drought: the river has pulled back and riverboats lie at a dock far below the old shore.",
+      "alt_nl": "The Spiegelwaal at Nijmegen, the side channel dug for Room for the River.",
+      "cap_br": "Tarumã, Manaus, 2023: in the drought the river pulled back and left the boat ramp high above the water. Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Doca_no_bairro_do_Tarum%C3%A3,_em_Manaus,_durante_seca_de_2023._Ao_fundo,_%C3%A9_poss%C3%ADvel_observar_um_banco_de_areia_onde_antes_s%C3%B3_havia_rio.jpg\" target=\"_blank\" rel=\"noopener\">Tiago da Mota e Silva</a>, Wikimedia Commons, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>, cropped.",
+      "cap_nl": "Spiegelwaal, Nijmegen, May 2016: the side channel dug for Room for the River, with the new city island beside it. Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Spiegelwaal_03_met_stadseiland.JPG\" target=\"_blank\" rel=\"noopener\">Havang(nl)</a>, Wikimedia Commons, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0</a>, cropped."
+    },
+    "ws": {
+      "kicker": "São Paulo, 2026",
+      "title": "The first workshops",
+      "text": "<p><strong>São Paulo</strong> · more than 50 participants · workshops on 31 August and 24 October, the October one at <a href=\"https://www.institutoampliar.org.br/\" target=\"_blank\" rel=\"noopener\">Ampliar</a></p>\n<p>The context mapping produced a wall of keywords, each from one person's own relation to water: <em>vida</em> and <em>sobrevivência</em> (life, survival), <em>seca</em> (drought), <em>cachoeira</em> and <em>calmaria</em> (waterfall, calm), <em>igualdade</em> (equality, said about the beach), <em>lembrança</em> and <em>infância</em> (memory, childhood), <em>chuva</em> (rain), <em>desperdício</em> (waste), <em>fé</em> and <em>esperança</em> (faith, hope). The younger group added <em>alagamento</em> (flooding) and <em>liberdade</em> (freedom).</p>\n<p>In the scenes, the news stories turned into lively town-hall meetings, with participants standing up and fighting for their rights.</p>"
+    },
+    "soon": "New workshops are in preparation. Dates and places appear here as soon as they are fixed. <a href=\"{{L}}oficinas/\" data-track=\"home-oficinas\">See the workshops</a>.",
+    "call": {
+      "title": "Have a group? Bring the workshop to it.",
+      "text": "We work with groups that already exist: classes, collectives, cultural programmes, teams and communities. 12 to 24 people, a 2.5-hour session, in Portuguese. Taking part is free.",
+      "btn": "Get in touch",
+      "subject": "I%20want%20to%20bring%20the%20workshop%20to%20my%20group",
+      "forum": "Next: a water forum. No date or place yet; we are gathering interest. Want to take part? Write to us:",
+      "forum_subject": "Water%20forum",
+      "minors": "For anyone under 18, photos and recordings need the permission of a parent or guardian."
+    },
+    "ig": {
+      "kicker": "On Instagram",
+      "title": "Follow Ponte em Cena",
+      "text": "What comes out of the workshops appears here: the scenes, the mosaics and the words people chose, in Portuguese.",
+      "btn": "Follow @ponteemcena"
     }
   }
 }

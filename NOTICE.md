@@ -70,6 +70,16 @@ cultural-programme site.
 No cookies, no third-party tracker, no third-party fonts, no embeds, no forms.
 Disclosed to visitors on `/privacidade/`.
 
+## Pictures and film on the home page
+
+| File | Source and licence | Credit shown on the page |
+|---|---|---|
+| `assets/photos/o1b-142.jpg`, `o1b-146.jpg`, `o1b-148.jpg` | Ponte em Cena, Oficina 01 at Ampliar, São Paulo, 24 Oct 2026. Ours; participants consulted and agreed to publication (declaration of 4 Nov 2026). No person flagged as a minor. | "Oficina 01 na Ampliar, São Paulo, 24 out. 2026. Foto: Ponte em Cena." (PT, EN, NL forms) |
+| `assets/photos/manaus-seca.webp` | Tiago da Mota e Silva, Wikimedia Commons, **CC BY-SA 4.0**, cropped | caption under the two shores |
+| `assets/photos/spiegelwaal.webp` | Havang(nl), Wikimedia Commons, **CC0**, cropped | caption under the two shores |
+| `assets/film/ponte-em-cena-film-{pt,en,nl}.mp4` and posters | Ponte em Cena. Music "Bossa Antigua" by Kevin MacLeod (incompetech.com), **CC BY 4.0**, excerpt edited. Photo of the Waal: Klankbeeld, Wikimedia Commons, **CC BY 4.0** | caption beside the film |
+| `assets/parts/truss.svg`, `bridge.svg`, `ponte-icon.webp` | Ours (Ponte em Cena mark and truss band) | none needed |
+
 ## Diagrams
 
 The diagrams in `_src/svg/` are ours. `bridge.svg` and its candidates come from
